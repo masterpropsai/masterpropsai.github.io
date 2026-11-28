@@ -6337,7 +6337,111 @@
           "result": "won"
         }
       ]
+    },
+    {
+      "id": "WKD-W4 · 27/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 384.7,
+      "publishedAt": "2026-11-27T03:16:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-28",
+      "dia": "2026-11-27",
+      "legs": [
+        {
+          "player": "West Ham vs Stoke City",
+          "prop": "Menos de 2 goles",
+          "match": "Championship",
+          "odd": 3.34,
+          "date": "Nov 28 · 15:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ZEN vs) CSKA Moscow",
+          "prop": "Menos de 1 goles de CSKA Moscow",
+          "match": "Premier League",
+          "odd": 2.1,
+          "date": "Nov 28 · 13:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WER vs) Borussia Monchengladbach",
+          "prop": "Menos de 1 goles de Borussia Monchengladbach",
+          "match": "Bundesliga",
+          "odd": 2.17,
+          "date": "Nov 27 · 19:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GO vs) PSV Eindhoven",
+          "prop": "Menos de 3 goles de PSV Eindhoven",
+          "match": "Eredivisie",
+          "odd": 1.92,
+          "date": "Nov 28 · 17:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Angers SCO vs RC Lens",
+          "prop": "Menos de 3 goles",
+          "match": "Ligue 1",
+          "odd": 1.8,
+          "date": "Nov 28 · 16:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ARO vs) Rio Ave",
+          "prop": "Menos de 1 goles de Rio Ave",
+          "match": "Primeira Liga",
+          "odd": 1.52,
+          "date": "Nov 28 · 15:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Cercle Brugge vs Mechelen",
+          "prop": "Menos de 3 goles",
+          "match": "Jupiler League",
+          "odd": 1.71,
+          "date": "Nov 28 · 17:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CHI vs) Charlotte",
+          "prop": "Menos de 2 goles de Charlotte",
+          "match": "MLS",
+          "odd": 1.5,
+          "date": "Nov 28 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Unione Venezia vs Bologna",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.4,
+          "date": "Nov 27 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Betis vs Rayo Vallecano",
+          "prop": "Menos de 4 goles",
+          "match": "La Liga",
+          "odd": 1.34,
+          "date": "Nov 28 · 13:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-28T18:59:24.363658+00:00"
+  "updated_at": "2026-11-28T21:47:41.453911+00:00"
 }
