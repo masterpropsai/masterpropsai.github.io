@@ -11107,7 +11107,84 @@
           "result": "won"
         }
       ]
+    },
+    {
+      "id": "SUN-S10 · 28/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 46.6,
+      "publishedAt": "2026-11-28T10:51:40Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-29",
+      "dia": "2026-11-28",
+      "legs": [
+        {
+          "player": "(GAI vs) Elfsborg",
+          "prop": "Menos de 1 goles de Elfsborg",
+          "match": "Allsvenskan",
+          "odd": 4.2,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ORE vs) Rodina Moscow",
+          "prop": "HÁ Rodina Moscow +1",
+          "match": "Premier League",
+          "odd": 1.52,
+          "date": "Nov 29 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Roma vs Monza 1912",
+          "prop": "Más de 3 goles",
+          "match": "Serie A",
+          "odd": 1.52,
+          "date": "Nov 29 · 17:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RIE vs) Hartberg",
+          "prop": "Hartberg No pierde y Más de 4.5 goles",
+          "match": "Bundesliga",
+          "odd": 1.74,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FOR vs) Heerenveen",
+          "prop": "Heerenveen Gana y Menos de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.44,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(AVI vs) Nagoya Grampus",
+          "prop": "Menos de 3.25 goles",
+          "match": "J-League",
+          "odd": 1.34,
+          "date": "Nov 29 · 06:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TRO vs) Sandefjord",
+          "prop": "Sandefjord Gana y Más de 5.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.43,
+          "date": "Nov 29 · 16:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-29T17:56:21.502556+00:00"
+  "updated_at": "2026-11-29T19:25:11.125743+00:00"
 }
