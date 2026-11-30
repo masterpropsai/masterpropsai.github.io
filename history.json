@@ -17937,7 +17937,2247 @@
           "result": "won"
         }
       ]
+    },
+    {
+      "id": "WKD-M3 · 29/11",
+      "tier": "megalodon",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 1059.2,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 1 goles",
+          "match": "Eliteserien",
+          "odd": 9.75,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LOK vs) Dynamo Makhachkala",
+          "prop": "Menos de 1 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.83,
+          "date": "Nov 29 · 16:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FIO vs) Udinese",
+          "prop": "Menos de 1 goles de Udinese",
+          "match": "Serie A",
+          "odd": 2.1,
+          "date": "Nov 29 · 11:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Sevilla",
+          "prop": "Menos de 1 goles de Sevilla",
+          "match": "La Liga",
+          "odd": 2.14,
+          "date": "Nov 29 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Royal Antwerp vs Anderlecht",
+          "prop": "Menos de 3 goles",
+          "match": "Jupiler League",
+          "odd": 1.78,
+          "date": "Nov 29 · 15:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BAY vs) Borussia Dortmund",
+          "prop": "Menos de 2 goles de Borussia Dortmund",
+          "match": "Bundesliga",
+          "odd": 1.6,
+          "date": "Nov 29 · 18:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAR vs) Swansea City",
+          "prop": "Menos de 2 goles de Swansea City",
+          "match": "Championship",
+          "odd": 1.55,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Feyenoord vs Ajax",
+          "prop": "Menos de 4 goles",
+          "match": "Eredivisie",
+          "odd": 1.5,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAM vs) Vasteras SK",
+          "prop": "Menos de 1 goles de Vasteras SK",
+          "match": "Allsvenskan",
+          "odd": 1.33,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 3 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 1.5,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W1 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 952.6,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Viking vs Valerenga",
+          "prop": "Menos de 2 goles",
+          "match": "Eliteserien",
+          "odd": 8.4,
+          "date": "Nov 29 · 18:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ATA vs) Lecce",
+          "prop": "Menos de 1 goles de Lecce",
+          "match": "Serie A",
+          "odd": 2.08,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROS vs) Krasnodar",
+          "prop": "Menos de 1 goles de Krasnodar",
+          "match": "Premier League",
+          "odd": 2.1,
+          "date": "Nov 29 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Benfica vs Famalicao",
+          "prop": "Menos de 3 goles",
+          "match": "Primeira Liga",
+          "odd": 2.17,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sociedad vs Sevilla",
+          "prop": "Menos de 3 goles",
+          "match": "La Liga",
+          "odd": 1.69,
+          "date": "Nov 29 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROY vs) Anderlecht",
+          "prop": "Menos de 2 goles de Anderlecht",
+          "match": "Jupiler League",
+          "odd": 1.53,
+          "date": "Nov 29 · 15:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FOR vs) Heerenveen",
+          "prop": "Menos de 2 goles de Heerenveen",
+          "match": "Eredivisie",
+          "odd": 1.64,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RAS vs) Freiburg",
+          "prop": "Menos de 2 goles de Freiburg",
+          "match": "Bundesliga",
+          "odd": 1.41,
+          "date": "Nov 29 · 14:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VAS vs) Hammarby",
+          "prop": "Menos de 3 goles de Hammarby",
+          "match": "Allsvenskan",
+          "odd": 1.45,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Universidad de Chile",
+          "prop": "Menos de 2 goles de Universidad de Chile",
+          "match": "Primera Division",
+          "odd": 1.38,
+          "date": "Nov 29 · 21:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W2 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 608.8,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Internacional vs Bragantino",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 3.26,
+          "date": "Nov 29 · 21:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Rosario Central vs Barracas Central",
+          "prop": "Menos de 2 goles",
+          "match": "Primera Division",
+          "odd": 2.41,
+          "date": "Nov 29 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SWA vs) Cardiff City",
+          "prop": "Menos de 1 goles de Cardiff City",
+          "match": "Championship",
+          "odd": 2.75,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Djurgardens vs Hacken",
+          "prop": "Menos de 3 goles",
+          "match": "Allsvenskan",
+          "odd": 1.86,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Everton vs Liverpool",
+          "prop": "Más de 3 goles",
+          "match": "Premier League",
+          "odd": 2.06,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Gana Espanyol",
+          "match": "La Liga",
+          "odd": 2.1,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Guadalajara vs Pachuca",
+          "prop": "Menos de 3 goles",
+          "match": "Liga MX",
+          "odd": 1.6,
+          "date": "Nov 30 · 01:07",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Greuther Furth vs Arminia Bielefeld",
+          "prop": "Menos de 3 goles",
+          "match": "Bundesliga",
+          "odd": 1.52,
+          "date": "Nov 29 · 12:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "IK Start vs Sarpsborg 08",
+          "prop": "Menos de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.44,
+          "date": "Nov 29 · 16:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W3 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 356.4,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Everton vs Liverpool",
+          "prop": "Menos de 2 goles",
+          "match": "Premier League",
+          "odd": 3.6,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(COM vs) Juventus",
+          "prop": "Menos de 1 goles de Juventus",
+          "match": "Serie A",
+          "odd": 1.84,
+          "date": "Nov 29 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "PEC Zwolle vs AZ Alkmaar",
+          "prop": "Menos de 3 goles",
+          "match": "Eredivisie",
+          "odd": 2.16,
+          "date": "Nov 29 · 15:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 2.09,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Celta vs Villarreal",
+          "prop": "Menos de 3 goles",
+          "match": "La Liga",
+          "odd": 1.65,
+          "date": "Nov 29 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(COB vs) Nublense",
+          "prop": "Menos de 2 goles de Nublense",
+          "match": "Primera Division",
+          "odd": 1.65,
+          "date": "Nov 29 · 23:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GAI vs) Elfsborg",
+          "prop": "Menos de 2 goles de Elfsborg",
+          "match": "Allsvenskan",
+          "odd": 1.58,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAR vs) Ried",
+          "prop": "Menos de 2 goles de Ried",
+          "match": "Bundesliga",
+          "odd": 1.41,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Swansea City vs Cardiff City",
+          "prop": "Menos de 4 goles",
+          "match": "Championship",
+          "odd": 1.31,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(OLY vs) Auxerre",
+          "prop": "Menos de 1.5 goles de Auxerre",
+          "match": "Ligue 1",
+          "odd": 1.5,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W5 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 278.2,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Vitoria Salvador vs Santos",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 3.08,
+          "date": "Nov 29 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ARS vs) Man. City",
+          "prop": "Menos de 1 goles de Man. City",
+          "match": "Premier League",
+          "odd": 2.23,
+          "date": "Nov 29 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Menos de 2 goles de Lillestrom",
+          "match": "Eliteserien",
+          "odd": 1.85,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Eintracht Braunschweig vs VfL Wolfsburg",
+          "prop": "Menos de 3 goles",
+          "match": "Bundesliga",
+          "odd": 2.16,
+          "date": "Nov 29 · 12:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Royale Union Saint-Gilloise vs Gent",
+          "prop": "Menos de 3 goles",
+          "match": "Jupiler League",
+          "odd": 1.62,
+          "date": "Nov 29 · 18:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MJA vs) Halmstads",
+          "prop": "Menos de 2 goles de Halmstads",
+          "match": "Allsvenskan",
+          "odd": 1.6,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAS vs) Braga",
+          "prop": "Menos de 2 goles de Braga",
+          "match": "Primeira Liga",
+          "odd": 1.59,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(UTR vs) ADO Den Haag",
+          "prop": "Menos de 2 goles de ADO Den Haag",
+          "match": "Eredivisie",
+          "odd": 1.36,
+          "date": "Nov 29 · 11:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(UNI vs) Union La Calera",
+          "prop": "Menos de 2 goles de Union La Calera",
+          "match": "Primera Division",
+          "odd": 1.37,
+          "date": "Nov 29 · 23:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Deportivo de A Coruna vs Barcelona",
+          "prop": "Menos de 5 goles",
+          "match": "La Liga",
+          "odd": 1.32,
+          "date": "Nov 29 · 15:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W6 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 214.3,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "N.E.C. vs Twente",
+          "prop": "Menos de 2 goles",
+          "match": "Eredivisie",
+          "odd": 5.62,
+          "date": "Nov 29 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(AIK vs) Kalmar",
+          "prop": "Menos de 1.5 goles de Kalmar",
+          "match": "Allsvenskan",
+          "odd": 2.19,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CAR vs) Swansea City",
+          "prop": "Menos de 1.5 goles de Swansea City",
+          "match": "Championship",
+          "odd": 2.1,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Internacional vs Bragantino",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.68,
+          "date": "Nov 29 · 21:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Arsenal vs Man. City",
+          "prop": "Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.73,
+          "date": "Nov 29 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRE vs) Arminia Bielefeld",
+          "prop": "Menos de 2 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 1.32,
+          "date": "Nov 29 · 12:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Menos de 1.5 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.48,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(AND vs) Royal Antwerp",
+          "prop": "Menos de 1.5 goles de Royal Antwerp",
+          "match": "Jupiler League",
+          "odd": 1.46,
+          "date": "Nov 29 · 15:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W7 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 149.8,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Atlético Mineiro vs Vasco da Gama",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 3.08,
+          "date": "Nov 29 · 22:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Kalmar vs AIK",
+          "prop": "Menos de 3 goles",
+          "match": "Allsvenskan",
+          "odd": 1.86,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Arsenal vs Man. City",
+          "prop": "Más de 3 goles",
+          "match": "Premier League",
+          "odd": 2.12,
+          "date": "Nov 29 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RAS vs) Freiburg",
+          "prop": "Menos de 1.5 goles de Freiburg",
+          "match": "Bundesliga",
+          "odd": 1.92,
+          "date": "Nov 29 · 14:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Audax Italiano vs Palestino",
+          "prop": "Menos de 3 goles",
+          "match": "Primera Division",
+          "odd": 1.55,
+          "date": "Nov 29 · 23:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIL vs) Celta",
+          "prop": "Menos de 1.5 goles de Celta",
+          "match": "La Liga",
+          "odd": 1.66,
+          "date": "Nov 29 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.38,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Fortuna Sittard vs Heerenveen",
+          "prop": "Menos de 4 goles",
+          "match": "Eredivisie",
+          "odd": 1.34,
+          "date": "Nov 29 · 13:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PAC vs) Guadalajara",
+          "prop": "Menos de 2.5 goles de Guadalajara",
+          "match": "Liga MX",
+          "odd": 1.35,
+          "date": "Nov 30 · 01:07",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W1 · 29/11",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 147.8,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Menos de 1 goles",
+          "match": "Premier League",
+          "odd": 7.75,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Cagliari Calcio vs Milan",
+          "prop": "Menos de 2.5 goles",
+          "match": "Serie A",
+          "odd": 2.03,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LEO vs) Cruz Azul",
+          "prop": "Menos de 1.5 goles de Cruz Azul",
+          "match": "Liga MX",
+          "odd": 2.28,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BEN vs) Famalicao",
+          "prop": "Menos de 0.5 goles de Famalicao",
+          "match": "Primeira Liga",
+          "odd": 1.68,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Gana Lillestrom",
+          "match": "Eliteserien",
+          "odd": 1.68,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Espanyol vs Getafe",
+          "prop": "Más de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.46,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S1 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 80.5,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 1 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 8.0,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Menos de 1.5 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 2.13,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Más de 1.5 goles de Milan",
+          "match": "Serie A",
+          "odd": 1.77,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Más de 1 goles de Espanyol",
+          "match": "La Liga",
+          "odd": 1.51,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Más de 0.5 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.3,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LEO vs) Cruz Azul",
+          "prop": "Cruz Azul No pierde y Más de 2.5 goles",
+          "match": "Liga MX",
+          "odd": 1.36,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S2 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 65.4,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Menos de 1 goles de Atalanta",
+          "match": "Serie A",
+          "odd": 4.3,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 2.09,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Gana Espanyol",
+          "match": "La Liga",
+          "odd": 2.1,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "HÁ Benfica -1.5",
+          "match": "Primeira Liga",
+          "odd": 1.54,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "HÁ Fakel Voronezh +1.5",
+          "match": "Premier League",
+          "odd": 1.51,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Cruz Azul vs Leon",
+          "prop": "Menos de 3.5 goles",
+          "match": "Liga MX",
+          "odd": 1.49,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S3 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 58.7,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Menos de 1 goles",
+          "match": "Primeira Liga",
+          "odd": 8.5,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Menos de 2 goles de Atalanta",
+          "match": "Serie A",
+          "odd": 1.58,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Más de 1.5 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 1.7,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.38,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Leon",
+          "prop": "HÁ Leon +1.5",
+          "match": "Liga MX",
+          "odd": 1.36,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Getafe",
+          "prop": "HÁ Getafe +1",
+          "match": "La Liga",
+          "odd": 1.37,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S4 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 48.0,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Menos de 1 goles de Lillestrom",
+          "match": "Eliteserien",
+          "odd": 5.9,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MIL vs) Cagliari Calcio",
+          "prop": "Menos de 1 goles de Cagliari Calcio",
+          "match": "Serie A",
+          "odd": 1.58,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "Más de 0.5 goles de Fakel Voronezh",
+          "match": "Premier League",
+          "odd": 1.69,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Menos de 3 goles",
+          "match": "Primeira Liga",
+          "odd": 1.45,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Leon",
+          "prop": "Menos de 1.5 goles de Leon",
+          "match": "Liga MX",
+          "odd": 1.41,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "HÁ Espanyol 0",
+          "match": "La Liga",
+          "odd": 1.49,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S5 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 45.9,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Menos de 1 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 4.2,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Menos de 1.5 goles de Milan",
+          "match": "Serie A",
+          "odd": 2.0,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAS vs) Braga",
+          "prop": "Más de 1.5 goles de Braga",
+          "match": "Primeira Liga",
+          "odd": 1.63,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Más de 1 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.68,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "HÁ Espanyol +0.25",
+          "match": "La Liga",
+          "odd": 1.34,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Leon",
+          "prop": "Leon No pierde y Más de 4.5 goles",
+          "match": "Liga MX",
+          "odd": 1.49,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S6 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 30.9,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Cruz Azul vs Leon",
+          "prop": "Menos de 2 goles",
+          "match": "Liga MX",
+          "odd": 3.8,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Gana Milan",
+          "match": "Serie A",
+          "odd": 1.77,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BEN vs) Famalicao",
+          "prop": "HÁ Famalicao +2.5",
+          "match": "Primeira Liga",
+          "odd": 1.59,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Menos de 1.5 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.48,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.31,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Espanyol Gana y Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 1.49,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S7 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 26.3,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Espanyol vs Getafe",
+          "prop": "Más de 2.5 goles",
+          "match": "La Liga",
+          "odd": 2.54,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 2.5 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 1.9,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "HÁ Fakel Voronezh +1.25",
+          "match": "Premier League",
+          "odd": 1.66,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Milan Gana y Menos de 1.5 goles",
+          "match": "Serie A",
+          "odd": 1.69,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LEO vs) Cruz Azul",
+          "prop": "Más de 2.25 goles",
+          "match": "Liga MX",
+          "odd": 1.36,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "HamKam No pierde y Más de 4.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.43,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S8 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 25.6,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(BEN vs) Famalicao",
+          "prop": "HÁ Famalicao +2",
+          "match": "Primeira Liga",
+          "odd": 1.92,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "HÁ Lillestrom -1",
+          "match": "Eliteserien",
+          "odd": 2.08,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Espanyol Gana y Más de 5.5 goles",
+          "match": "La Liga",
+          "odd": 1.72,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Atalanta No pierde y Menos de 2.5 goles",
+          "match": "Serie A",
+          "odd": 1.68,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Cruz Azul vs Leon",
+          "prop": "Primero en (3) goles - Ninguno",
+          "match": "Liga MX",
+          "odd": 1.5,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Spartak Moscú Anota próximo gol (1)",
+          "match": "Premier League",
+          "odd": 1.48,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S9 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 24.3,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "HÁ Fakel Voronezh +1",
+          "match": "Premier League",
+          "odd": 1.88,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LEO vs) Cruz Azul",
+          "prop": "Más de 2 goles de Cruz Azul",
+          "match": "Liga MX",
+          "odd": 2.05,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Atalanta Gana y Más de 5.5 goles",
+          "match": "Serie A",
+          "odd": 1.74,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "HÁ Espanyol -0.25",
+          "match": "La Liga",
+          "odd": 1.79,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 3 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 1.5,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Lillestrom Gana y Más de 3.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.35,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S10 · 29/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 21.9,
+      "publishedAt": "2026-11-29T10:57:13Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-29",
+      "legs": [
+        {
+          "player": "Cruz Azul vs Leon",
+          "prop": "Más de 3.5 goles",
+          "match": "Liga MX",
+          "odd": 2.3,
+          "date": "Nov 30 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "HÁ Benfica -2",
+          "match": "Primeira Liga",
+          "odd": 1.87,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Espanyol Gana y Más de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.61,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Más de 2.75 goles",
+          "match": "Eliteserien",
+          "odd": 1.57,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Menos de 2 goles de Milan",
+          "match": "Serie A",
+          "odd": 1.46,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "Más de 1.75 goles",
+          "match": "Premier League",
+          "odd": 1.38,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S1 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 38.2,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Lecce vs Atalanta",
+          "prop": "Menos de 1 goles",
+          "match": "Serie A",
+          "odd": 9.95,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Menos de 1 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.94,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 3 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 1.5,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Menos de 3.5 goles",
+          "match": "Premier League",
+          "odd": 1.32,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S2 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 29.5,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Menos de 1 goles",
+          "match": "Premier League",
+          "odd": 7.75,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Getafe",
+          "prop": "Menos de 1 goles de Getafe",
+          "match": "La Liga",
+          "odd": 1.57,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MIL vs) Cagliari Calcio",
+          "prop": "Menos de 1 goles de Cagliari Calcio",
+          "match": "Serie A",
+          "odd": 1.64,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Menos de 3 goles",
+          "match": "Primeira Liga",
+          "odd": 1.48,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S3 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 23.3,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Menos de 1 goles de Lillestrom",
+          "match": "Eliteserien",
+          "odd": 6.1,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Cagliari Calcio vs Milan",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.52,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BEN vs) Famalicao",
+          "prop": "Menos de 0.5 goles de Famalicao",
+          "match": "Primeira Liga",
+          "odd": 1.72,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.46,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S4 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 23.1,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(CAS vs) Braga",
+          "prop": "Menos de 1 goles de Braga",
+          "match": "Primeira Liga",
+          "odd": 4.9,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATA vs) Lecce",
+          "prop": "Menos de 1 goles de Lecce",
+          "match": "Serie A",
+          "odd": 2.17,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Menos de 2.5 goles de Lillestrom",
+          "match": "Eliteserien",
+          "odd": 1.5,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Espanyol vs Getafe",
+          "prop": "Más de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.45,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S5 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 18.6,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Menos de 1 goles de Atalanta",
+          "match": "Serie A",
+          "odd": 4.6,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Benfica vs Famalicao",
+          "prop": "Menos de 3 goles",
+          "match": "Primeira Liga",
+          "odd": 2.17,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.31,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Menos de 1.5 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.42,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S6 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 16.1,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 2 goles",
+          "match": "Eliteserien",
+          "odd": 4.37,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LEC vs) Atalanta",
+          "prop": "Menos de 2 goles de Atalanta",
+          "match": "Serie A",
+          "odd": 1.65,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Menos de 2 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 1.58,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Benfica vs Famalicao",
+          "prop": "Menos de 4 goles",
+          "match": "Primeira Liga",
+          "odd": 1.41,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S7 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 16.1,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Benfica vs Famalicao",
+          "prop": "Menos de 2 goles",
+          "match": "Primeira Liga",
+          "odd": 4.75,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Lecce vs Atalanta",
+          "prop": "Menos de 3.5 goles",
+          "match": "Serie A",
+          "odd": 1.66,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "HÁ HamKam +1.5",
+          "match": "Eliteserien",
+          "odd": 1.51,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Menos de 2.5 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 1.35,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S8 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 15.4,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Menos de 1 goles de Spartak Moscú",
+          "match": "Premier League",
+          "odd": 4.2,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Espanyol vs Getafe",
+          "prop": "Menos de 2 goles",
+          "match": "La Liga",
+          "odd": 2.06,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lecce vs Atalanta",
+          "prop": "Menos de 4 goles",
+          "match": "Serie A",
+          "odd": 1.35,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Menos de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.32,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S9 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 12.6,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Lecce vs Atalanta",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 3.98,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "HÁ Benfica -1.5",
+          "match": "Primeira Liga",
+          "odd": 1.54,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "HÁ Fakel Voronezh +1.5",
+          "match": "Premier League",
+          "odd": 1.51,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.36,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S10 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 12.5,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(CAG vs) Milan",
+          "prop": "Menos de 1 goles de Milan",
+          "match": "Serie A",
+          "odd": 3.4,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CAS vs) Braga",
+          "prop": "Menos de 2 goles de Braga",
+          "match": "Primeira Liga",
+          "odd": 1.63,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 3.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.66,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SPA vs) Fakel Voronezh",
+          "prop": "Menos de 1 goles de Fakel Voronezh",
+          "match": "Premier League",
+          "odd": 1.36,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H1 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 9.0,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 2 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 2.85,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ATA vs) Lecce",
+          "prop": "Menos de 1.5 goles de Lecce",
+          "match": "Serie A",
+          "odd": 1.53,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Más de 2.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.48,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Getafe",
+          "prop": "HÁ Getafe +1",
+          "match": "La Liga",
+          "odd": 1.39,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H2 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 8.7,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Cagliari Calcio vs Milan",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 2.74,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Gana Lillestrom",
+          "match": "Eliteserien",
+          "odd": 1.62,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAM vs) Benfica",
+          "prop": "Menos de 3.5 goles de Benfica",
+          "match": "Primeira Liga",
+          "odd": 1.32,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "HÁ Espanyol 0",
+          "match": "La Liga",
+          "odd": 1.48,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H3 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 8.5,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Fakel Voronezh vs Spartak Moscú",
+          "prop": "Menos de 2 goles",
+          "match": "Premier League",
+          "odd": 2.6,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BEN vs) Famalicao",
+          "prop": "HÁ Famalicao +2.5",
+          "match": "Primeira Liga",
+          "odd": 1.59,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MIL vs) Cagliari Calcio",
+          "prop": "HÁ Cagliari Calcio +1.5",
+          "match": "Serie A",
+          "odd": 1.39,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Espanyol Gana y Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 1.48,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H4 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 7.8,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Menos de 2 goles",
+          "match": "Primeira Liga",
+          "odd": 2.64,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Menos de 1.5 goles de Espanyol",
+          "match": "La Liga",
+          "odd": 1.6,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATA vs) Lecce",
+          "prop": "Más de 0.5 goles de Lecce",
+          "match": "Serie A",
+          "odd": 1.39,
+          "date": "Nov 30 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(LIL vs) HamKam",
+          "prop": "Más de 0.5 goles de HamKam",
+          "match": "Eliteserien",
+          "odd": 1.33,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H5 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 7.4,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(GET vs) Espanyol",
+          "prop": "Menos de 1 goles de Espanyol",
+          "match": "La Liga",
+          "odd": 2.46,
+          "date": "Nov 30 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BRA vs) Casa Pia",
+          "prop": "HÁ Casa Pia +1.5",
+          "match": "Primeira Liga",
+          "odd": 1.6,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MIL vs) Cagliari Calcio",
+          "prop": "Menos de 1.5 goles de Cagliari Calcio",
+          "match": "Serie A",
+          "odd": 1.3,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HAM vs) Lillestrom",
+          "prop": "Más de 1.5 goles de Lillestrom",
+          "match": "Eliteserien",
+          "odd": 1.45,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H6 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 6,
+      "totalOdds": 6.7,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-11-30",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Lillestrom vs HamKam",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 2.04,
+          "date": "Nov 30 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MIL vs) Cagliari Calcio",
+          "prop": "Más de 0.5 goles de Cagliari Calcio",
+          "match": "Serie A",
+          "odd": 1.53,
+          "date": "Nov 30 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Casa Pia vs Braga",
+          "prop": "Más de 2 goles",
+          "match": "Primeira Liga",
+          "odd": 1.48,
+          "date": "Nov 30 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FAK vs) Spartak Moscú",
+          "prop": "Spartak Moscú No pierde y Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.46,
+          "date": "Nov 30 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-30T12:14:46.147194+00:00"
+  "updated_at": "2026-11-30T22:41:35.675050+00:00"
 }
