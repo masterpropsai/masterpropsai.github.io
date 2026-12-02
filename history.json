@@ -21234,7 +21234,700 @@
           "result": "won"
         }
       ]
+    },
+    {
+      "id": "SUN-M3 · 28/11",
+      "tier": "megalodon",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 12600.4,
+      "publishedAt": "2026-11-28T10:51:40Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-28",
+      "legs": [
+        {
+          "player": "1. Magdeburg vs Energie Cottbus",
+          "prop": "Menos de 2 goles",
+          "match": "Bundesliga",
+          "odd": 5.75,
+          "date": "Nov 29 · 12:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Halmstads vs Mjallby",
+          "prop": "Menos de 2 goles",
+          "match": "Allsvenskan",
+          "odd": 2.92,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(UTR vs) ADO Den Haag",
+          "prop": "Menos de 1 goles de ADO Den Haag",
+          "match": "Eredivisie",
+          "odd": 2.75,
+          "date": "Nov 29 · 11:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(NAP vs) Sassuolo",
+          "prop": "Menos de 1 goles de Sassuolo",
+          "match": "Serie A",
+          "odd": 1.94,
+          "date": "Nov 29 · 14:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRY vs) Hull City",
+          "prop": "Menos de 1 goles de Hull City",
+          "match": "Premier League",
+          "odd": 1.96,
+          "date": "Nov 29 · 14:05",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Toulouse vs Stade Rennais",
+          "prop": "Menos de 3 goles",
+          "match": "Ligue 1",
+          "odd": 1.81,
+          "date": "Nov 29 · 16:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sandefjord vs Tromso",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 1.81,
+          "date": "Nov 29 · 16:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(NUB vs) Cobresal",
+          "prop": "Menos de 1 goles de Cobresal",
+          "match": "Primera Division",
+          "odd": 1.7,
+          "date": "Nov 29 · 23:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Yokohama F. Marinos vs Tokyo",
+          "prop": "Menos de 3 goles",
+          "match": "J-League",
+          "odd": 1.58,
+          "date": "Nov 29 · 05:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Deportivo de A Coruna vs Barcelona",
+          "prop": "Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.56,
+          "date": "Nov 29 · 15:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(STA vs) Brugge",
+          "prop": "Menos de 2.5 goles de Brugge",
+          "match": "Jupiler League",
+          "odd": 1.61,
+          "date": "Nov 29 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GUA vs) Pachuca",
+          "prop": "Menos de 1.5 goles de Pachuca",
+          "match": "Liga MX",
+          "odd": 1.33,
+          "date": "Nov 30 · 01:07",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GIL vs) Estoril",
+          "prop": "HÁ Estoril +1.5",
+          "match": "Primeira Liga",
+          "odd": 1.33,
+          "date": "Nov 29 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DAL vs) Portland Timbers",
+          "prop": "Portland Timbers Gana y Más de 4.5 goles",
+          "match": "MLS",
+          "odd": 1.37,
+          "date": "Nov 29 · 03:30",
+          "sport": "futbol",
+          "result": null
+        },
+        {
+          "player": "(CAR vs) Swansea City",
+          "prop": "Swansea City No pierde y Menos de 3.5 goles",
+          "match": "Championship",
+          "odd": 1.34,
+          "date": "Nov 29 · 12:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S1 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 14.8,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Pohang Steelers vs Shanghai Port",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions Elite",
+          "odd": 9.95,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Menos de 3.5 goles",
+          "match": "Premier League",
+          "odd": 1.49,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S2 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 12.9,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Kashiwa Reysol vs Hanoi Police",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions Elite",
+          "odd": 9.75,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Más de 2 goles",
+          "match": "Premier League",
+          "odd": 1.32,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S3 · 30/11",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 11.4,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Buriram United vs Kyoto Sanga",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions Elite",
+          "odd": 8.35,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Menos de 2 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.37,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H1 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 5.0,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(BUR vs) Kyoto Sanga",
+          "prop": "Menos de 1 goles de Kyoto Sanga",
+          "match": "AFC Champions Elite",
+          "odd": 2.21,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(COV vs) Ipswich Town",
+          "prop": "Más de 1.5 goles de Ipswich Town",
+          "match": "Premier League",
+          "odd": 2.26,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H2 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.6,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Beijing Guoan vs Ratchaburi",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 2.09,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(COV vs) Ipswich Town",
+          "prop": "HÁ Ipswich Town 0",
+          "match": "Premier League",
+          "odd": 2.22,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H3 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.3,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "Darul Takzim vs Daejeon Hana Citizen",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.99,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Más de 3 goles",
+          "match": "Premier League",
+          "odd": 2.14,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H4 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 3.8,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(DAE vs) Darul Takzim",
+          "prop": "Menos de 2 goles de Darul Takzim",
+          "match": "AFC Champions Elite",
+          "odd": 1.93,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Más de 1.5 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.98,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H5 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 3.3,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(BEI vs) Ratchaburi",
+          "prop": "Menos de 1 goles de Ratchaburi",
+          "match": "AFC Champions Elite",
+          "odd": 1.81,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Menos de 1.5 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.84,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H6 · 30/11",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 6,
+      "totalOdds": 3.1,
+      "publishedAt": "2026-11-30T12:14:57Z",
+      "status": "won",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-11-30",
+      "legs": [
+        {
+          "player": "(DAR vs) Daejeon Hana Citizen",
+          "prop": "Menos de 1 goles de Daejeon Hana Citizen",
+          "match": "AFC Champions Elite",
+          "odd": 1.77,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.75,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S1 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 13.4,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Kashiwa Reysol vs Hanoi Police",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions Elite",
+          "odd": 9.75,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Menos de 2 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.37,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S2 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 12.9,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Pohang Steelers vs Shanghai Port",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions Elite",
+          "odd": 9.75,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Más de 2 goles",
+          "match": "Premier League",
+          "odd": 1.32,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H1 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 9.0,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(HAN vs) Kashiwa Reysol",
+          "prop": "Menos de 1 goles de Kashiwa Reysol",
+          "match": "AFC Champions Elite",
+          "odd": 6.9,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(COV vs) Ipswich Town",
+          "prop": "HÁ Ipswich Town +1",
+          "match": "Premier League",
+          "odd": 1.31,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H2 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.5,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "won",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Beijing Guoan vs Ratchaburi",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 2.26,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Más de 1.5 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.98,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H3 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.4,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(SHA vs) Pohang Steelers",
+          "prop": "Menos de 1 goles de Pohang Steelers",
+          "match": "AFC Champions Elite",
+          "odd": 1.95,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(COV vs) Ipswich Town",
+          "prop": "Más de 1.5 goles de Ipswich Town",
+          "match": "Premier League",
+          "odd": 2.26,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H4 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.1,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(NEW vs) Vissel Kobe",
+          "prop": "Menos de 3 goles de Vissel Kobe",
+          "match": "AFC Champions Elite",
+          "odd": 1.85,
+          "date": "Dec 01 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(COV vs) Ipswich Town",
+          "prop": "HÁ Ipswich Town 0",
+          "match": "Premier League",
+          "odd": 2.22,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H5 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.1,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Darul Takzim vs Daejeon Hana Citizen",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.92,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Coventry City vs Ipswich Town",
+          "prop": "Más de 3 goles",
+          "match": "Premier League",
+          "odd": 2.14,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H6 · 01/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.0,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-02",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(RAT vs) Beijing Guoan",
+          "prop": "Menos de 2 goles de Beijing Guoan",
+          "match": "AFC Champions Elite",
+          "odd": 2.2,
+          "date": "Dec 01 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(IPS vs) Coventry City",
+          "prop": "Menos de 1.5 goles de Coventry City",
+          "match": "Premier League",
+          "odd": 1.84,
+          "date": "Dec 01 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-01T19:53:31.560133+00:00"
+  "updated_at": "2026-12-02T00:20:55.547844+00:00"
 }
