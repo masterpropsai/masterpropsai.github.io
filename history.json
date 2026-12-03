@@ -21927,7 +21927,1521 @@
           "result": "lost"
         }
       ]
+    },
+    {
+      "id": "SUN-S1 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 86.5,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Bahia vs Atlético Mineiro",
+          "prop": "Menos de 1 goles",
+          "match": "Serie A",
+          "odd": 9.0,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HEA vs) Aberdeen",
+          "prop": "Menos de 1 goles de Aberdeen",
+          "match": "Premier League",
+          "odd": 1.75,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GAM vs) Jeonbuk Hyundai Motors",
+          "prop": "Menos de 1.5 goles de Jeonbuk Hyundai Motors",
+          "match": "AFC Champions Elite",
+          "odd": 1.73,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Menos de 3 goles de Madrid",
+          "match": "La Liga",
+          "odd": 1.42,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "Más de 1 goles de New England Revolution",
+          "match": "MLS",
+          "odd": 1.49,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Deportivo Toluca Gana y Menos de 1.5 goles",
+          "match": "Liga MX",
+          "odd": 1.5,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S2 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 79.0,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Clube do Remo vs Corinthians",
+          "prop": "Menos de 1 goles",
+          "match": "Serie A",
+          "odd": 8.05,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CRY vs) Chelsea",
+          "prop": "Menos de 2 goles de Chelsea",
+          "match": "Premier League",
+          "odd": 1.9,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(JEO vs) Gamba Osaka",
+          "prop": "Más de 1 goles de Gamba Osaka",
+          "match": "AFC Champions Elite",
+          "odd": 1.53,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "Cruz Azul Total Par",
+          "match": "Liga MX",
+          "odd": 1.76,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAD vs) Sociedad",
+          "prop": "Más de 0.5 goles de Sociedad",
+          "match": "La Liga",
+          "odd": 1.4,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Philadelphia Union No pierde y Más de 2.5 goles",
+          "match": "MLS",
+          "odd": 1.37,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S3 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 66.4,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Paranaense vs Sao Paulo",
+          "prop": "Menos de 1 goles",
+          "match": "Serie A",
+          "odd": 9.0,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CEL vs) Dundee",
+          "prop": "Menos de 1 goles de Dundee",
+          "match": "Premier League",
+          "odd": 1.51,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Jeonbuk Hyundai Motors vs Gamba Osaka",
+          "prop": "Más de 2.5 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.8,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Gana Madrid",
+          "match": "La Liga",
+          "odd": 1.5,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Deportivo Toluca No pierde y Menos de 3.5 goles",
+          "match": "Liga MX",
+          "odd": 1.32,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Philadelphia Union Gana y Menos de 1.5 goles",
+          "match": "MLS",
+          "odd": 1.37,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S4 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 55.3,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(ABE vs) Heart of Midlothian",
+          "prop": "Menos de 1 goles de Heart of Midlothian",
+          "match": "Premier League",
+          "odd": 6.05,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Santos vs Botafogo",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.96,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Más de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.65,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Más de 2 goles de Madrid",
+          "match": "La Liga",
+          "odd": 1.55,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "New England Revolution Gana y Más de 5.5 goles",
+          "match": "MLS",
+          "odd": 1.35,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "Cruz Azul No pierde y Menos de 2.5 goles",
+          "match": "Liga MX",
+          "odd": 1.35,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S5 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 38.6,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Menos de 1 goles de Deportivo Toluca",
+          "match": "Liga MX",
+          "odd": 3.6,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SAN vs) Botafogo",
+          "prop": "Menos de 1 goles de Botafogo",
+          "match": "Serie A",
+          "odd": 2.27,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAN vs) Newcastle",
+          "prop": "Menos de 2 goles de Newcastle",
+          "match": "Premier League",
+          "odd": 1.52,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "HÁ Madrid -1",
+          "match": "La Liga",
+          "odd": 1.67,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 4.5 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.31,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "New England Revolution vs Philadelphia Union",
+          "prop": "Primero en (3) goles - Ninguno",
+          "match": "MLS",
+          "odd": 1.42,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S6 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 38.5,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 2 goles",
+          "match": "AFC Champions Elite",
+          "odd": 4.74,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRE vs) Mirassol",
+          "prop": "Menos de 1 goles de Mirassol",
+          "match": "Serie A",
+          "odd": 1.78,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Bournemouth vs Brighton",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.74,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Sociedad vs Madrid",
+          "prop": "Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.47,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "New England Revolution No pierde y Más de 2.5 goles",
+          "match": "MLS",
+          "odd": 1.33,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Más de 2.25 goles",
+          "match": "Liga MX",
+          "odd": 1.34,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S7 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 37.3,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Menos de 1 goles de Philadelphia Union",
+          "match": "MLS",
+          "odd": 3.04,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BGT vs) Fluminense",
+          "prop": "Menos de 1 goles de Fluminense",
+          "match": "Serie A",
+          "odd": 1.84,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(AVL vs) Everton",
+          "prop": "Menos de 1 goles de Everton",
+          "match": "Premier League",
+          "odd": 2.06,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATM vs) Barcelona",
+          "prop": "Menos de 3 goles de Barcelona",
+          "match": "La Liga",
+          "odd": 1.53,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Jeonbuk Hyundai Motors vs Gamba Osaka",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.59,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "HÁ Cruz Azul +1",
+          "match": "Liga MX",
+          "odd": 1.33,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S8 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 36.2,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Bahia vs Atlético Mineiro",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 3.38,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Newcastle vs Man. United",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 2.14,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FCB vs) Atletico Madrid",
+          "prop": "HÁ Atletico Madrid +2",
+          "match": "La Liga",
+          "odd": 1.51,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Kashima Antlers",
+          "prop": "HÁ Kashima Antlers -1",
+          "match": "AFC Champions Elite",
+          "odd": 1.6,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Menos de 3.75 goles",
+          "match": "Liga MX",
+          "odd": 1.42,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Philadelphia Union Gana y Más de 5.5 goles",
+          "match": "MLS",
+          "odd": 1.46,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S9 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 30.0,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Paranaense vs Sao Paulo",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 2.85,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Chelsea vs Crystal Palace",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 2.07,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "New England Revolution No pierde y Menos de 1.5 goles",
+          "match": "MLS",
+          "odd": 1.8,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GAM vs) Jeonbuk Hyundai Motors",
+          "prop": "Jeonbuk Hyundai Motors No pierde y Menos de 4.5 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.61,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATM vs) Barcelona",
+          "prop": "Menos de 3.5 goles de Barcelona",
+          "match": "La Liga",
+          "odd": 1.35,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "Cruz Azul Gana y Más de 5.5 goles",
+          "match": "Liga MX",
+          "odd": 1.3,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S10 · 01/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 29.4,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Deportivo Toluca vs Cruz Azul",
+          "prop": "Menos de 2 goles",
+          "match": "Liga MX",
+          "odd": 3.82,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOT vs) Santos",
+          "prop": "Menos de 2 goles de Santos",
+          "match": "Serie A",
+          "odd": 1.63,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Aston Villa vs Everton",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.7,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Kashima Antlers",
+          "prop": "Menos de 3 goles de Kashima Antlers",
+          "match": "AFC Champions Elite",
+          "odd": 1.35,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATM vs) Barcelona",
+          "prop": "Gana Barcelona",
+          "match": "La Liga",
+          "odd": 1.46,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "Menos de 3.75 goles",
+          "match": "MLS",
+          "odd": 1.41,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S1 · 01/12",
+      "tier": "segura",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 6,
+      "totalOdds": 4.5,
+      "publishedAt": "2026-12-01T09:35:26Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-01",
+      "legs": [
+        {
+          "player": "Bahia vs Atlético Mineiro",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.72,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Newcastle vs Man. United",
+          "prop": "Menos de 4 goles",
+          "match": "Premier League",
+          "odd": 1.42,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FCB vs) Atletico Madrid",
+          "prop": "HÁ Atletico Madrid +2.5",
+          "match": "La Liga",
+          "odd": 1.37,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAS vs) Port",
+          "prop": "Menos de 1.5 goles de Port",
+          "match": "AFC Champions Elite",
+          "odd": 1.33,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W1 · 02/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 123.7,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Barcelona vs Atletico Madrid",
+          "prop": "Menos de 2 goles",
+          "match": "La Liga",
+          "odd": 6.48,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SAN vs) Botafogo",
+          "prop": "Menos de 1 goles de Botafogo",
+          "match": "Serie A",
+          "odd": 2.1,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAN vs) Leeds",
+          "prop": "Menos de 1 goles de Leeds",
+          "match": "Premier League",
+          "odd": 1.85,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PER vs) Viettel",
+          "prop": "Menos de 1 goles de Viettel",
+          "match": "AFC Champions 2",
+          "odd": 1.65,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "San Jose Earthquakes vs Houston Dynamo",
+          "prop": "Menos de 3 goles",
+          "match": "MLS",
+          "odd": 1.66,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 4 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.38,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Menos de 2.5 goles de Deportivo Toluca",
+          "match": "Liga MX",
+          "odd": 1.3,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S1 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 88.7,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(SAO vs) Paranaense",
+          "prop": "Menos de 1 goles de Paranaense",
+          "match": "Serie A",
+          "odd": 4.6,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAN vs) Leeds",
+          "prop": "Menos de 1 goles de Leeds",
+          "match": "Premier League",
+          "odd": 1.85,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions Elite",
+          "odd": 2.08,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SEO vs) Melbourne Victory",
+          "prop": "Menos de 1 goles de Melbourne Victory",
+          "match": "AFC Champions 2",
+          "odd": 1.61,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAD vs) Sociedad",
+          "prop": "Menos de 1 goles de Sociedad",
+          "match": "La Liga",
+          "odd": 1.8,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "Menos de 2.5 goles de Deportivo Toluca",
+          "match": "Liga MX",
+          "odd": 1.3,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "HÁ New England Revolution +1",
+          "match": "MLS",
+          "odd": 1.33,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S2 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 82.0,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "New England Revolution vs Philadelphia Union",
+          "prop": "Menos de 2 goles",
+          "match": "MLS",
+          "odd": 3.65,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BAH vs) Atlético Mineiro",
+          "prop": "Menos de 1 goles de Atlético Mineiro",
+          "match": "Serie A",
+          "odd": 2.18,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DUN vs) Celtic",
+          "prop": "Menos de 2 goles de Celtic",
+          "match": "Premier League",
+          "odd": 2.25,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ATM vs) Barcelona",
+          "prop": "Menos de 3 goles de Barcelona",
+          "match": "La Liga",
+          "odd": 1.53,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Seoul vs Melbourne Victory",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions 2",
+          "odd": 1.63,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GAM vs) Jeonbuk Hyundai Motors",
+          "prop": "Menos de 2 goles de Jeonbuk Hyundai Motors",
+          "match": "AFC Champions Elite",
+          "odd": 1.36,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "Cruz Azul No pierde y Menos de 2.5 goles",
+          "match": "Liga MX",
+          "odd": 1.35,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S3 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 79.0,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Man. City vs Leeds",
+          "prop": "Menos de 2 goles",
+          "match": "Premier League",
+          "odd": 3.85,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SAN vs) Botafogo",
+          "prop": "Menos de 1 goles de Botafogo",
+          "match": "Serie A",
+          "odd": 2.1,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FCB vs) Atletico Madrid",
+          "prop": "HÁ Atletico Madrid +1.5",
+          "match": "La Liga",
+          "odd": 1.92,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Cruz Azul",
+          "prop": "Menos de 1.5 goles de Cruz Azul",
+          "match": "Liga MX",
+          "odd": 1.65,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 3.5 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.68,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MEL vs) Seoul",
+          "prop": "Menos de 2.5 goles de Seoul",
+          "match": "AFC Champions 2",
+          "odd": 1.37,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Más de 1 goles de Philadelphia Union",
+          "match": "MLS",
+          "odd": 1.34,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S4 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 66.6,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Seoul vs Melbourne Victory",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions 2",
+          "odd": 7.28,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HEA vs) Aberdeen",
+          "prop": "Menos de 1 goles de Aberdeen",
+          "match": "Premier League",
+          "odd": 1.75,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOT vs) Santos",
+          "prop": "Menos de 2 goles de Santos",
+          "match": "Serie A",
+          "odd": 1.73,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Menos de 3 goles de Madrid",
+          "match": "La Liga",
+          "odd": 1.5,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Más de 2.5 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.47,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Philadelphia Union Gana y Menos de 1.5 goles",
+          "match": "MLS",
+          "odd": 1.37,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S5 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 63.6,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Bragantino vs Fluminense",
+          "prop": "Menos de 1 goles",
+          "match": "Serie A",
+          "odd": 8.8,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(NOT vs) Hull City",
+          "prop": "Menos de 1 goles de Hull City",
+          "match": "Premier League",
+          "odd": 1.79,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Sociedad vs Madrid",
+          "prop": "Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.51,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Port vs Kashima Antlers",
+          "prop": "Menos de 4 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.38,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PER vs) Viettel",
+          "prop": "Menos de 1.5 goles de Viettel",
+          "match": "AFC Champions 2",
+          "odd": 1.3,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "Más de 1 goles de New England Revolution",
+          "match": "MLS",
+          "odd": 1.49,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S6 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 55.3,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(POR vs) Kashima Antlers",
+          "prop": "Menos de 1 goles de Kashima Antlers",
+          "match": "AFC Champions Elite",
+          "odd": 7.2,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FLU vs) Bragantino",
+          "prop": "Menos de 2 goles de Bragantino",
+          "match": "Serie A",
+          "odd": 1.72,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Aston Villa vs Everton",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.63,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Gana Madrid",
+          "match": "La Liga",
+          "odd": 1.45,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PER vs) Viettel",
+          "prop": "Más de 0.5 goles de Viettel",
+          "match": "AFC Champions 2",
+          "odd": 1.42,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "New England Revolution No pierde y Más de 2.5 goles",
+          "match": "MLS",
+          "odd": 1.33,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S7 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 40.8,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(CAM vs) Bahia",
+          "prop": "Menos de 1 goles de Bahia",
+          "match": "Serie A",
+          "odd": 4.7,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CRY vs) Chelsea",
+          "prop": "Menos de 2 goles de Chelsea",
+          "match": "Premier League",
+          "odd": 1.87,
+          "date": "Dec 02 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MEL vs) Seoul",
+          "prop": "Más de 1.5 goles de Seoul",
+          "match": "AFC Champions 2",
+          "odd": 1.57,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "HÁ Madrid -1",
+          "match": "La Liga",
+          "odd": 1.61,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Kashima Antlers",
+          "prop": "Más de 1.5 goles de Kashima Antlers",
+          "match": "AFC Champions Elite",
+          "odd": 1.36,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENG vs) Philadelphia Union",
+          "prop": "Philadelphia Union Gana y Más de 4.5 goles",
+          "match": "MLS",
+          "odd": 1.35,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S8 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 24.4,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Clube do Remo vs Corinthians",
+          "prop": "Menos de 2 goles",
+          "match": "Serie A",
+          "odd": 2.35,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Heart of Midlothian vs Aberdeen",
+          "prop": "Menos de 3 goles",
+          "match": "Premier League",
+          "odd": 1.86,
+          "date": "Dec 02 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(POR vs) Kashima Antlers",
+          "prop": "HÁ Kashima Antlers -1",
+          "match": "AFC Champions Elite",
+          "odd": 1.68,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CRU vs) Deportivo Toluca",
+          "prop": "HÁ Deportivo Toluca 0",
+          "match": "Liga MX",
+          "odd": 1.57,
+          "date": "Dec 03 · 02:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FCB vs) Atletico Madrid",
+          "prop": "Menos de 1.5 goles de Atletico Madrid",
+          "match": "La Liga",
+          "odd": 1.42,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PER vs) Viettel",
+          "prop": "HÁ Viettel +1",
+          "match": "AFC Champions 2",
+          "odd": 1.49,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S9 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 18.9,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(NEW vs) Man. United",
+          "prop": "Menos de 1.5 goles de Man. United",
+          "match": "Premier League",
+          "odd": 1.83,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SOC vs) Madrid",
+          "prop": "Menos de 2.5 goles de Madrid",
+          "match": "La Liga",
+          "odd": 1.9,
+          "date": "Dec 02 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(CAM vs) Bahia",
+          "prop": "Menos de 2 goles de Bahia",
+          "match": "Serie A",
+          "odd": 1.6,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "Más de 2.75 goles",
+          "match": "MLS",
+          "odd": 1.76,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MEL vs) Seoul",
+          "prop": "Más de 2.25 goles",
+          "match": "AFC Champions 2",
+          "odd": 1.47,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAS vs) Port",
+          "prop": "Menos de 4.25 goles",
+          "match": "AFC Champions Elite",
+          "odd": 1.31,
+          "date": "Dec 02 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S10 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 18.8,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Aston Villa vs Everton",
+          "prop": "Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.86,
+          "date": "Dec 02 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ATM vs) Barcelona",
+          "prop": "Menos de 2.5 goles de Barcelona",
+          "match": "La Liga",
+          "odd": 1.93,
+          "date": "Dec 02 · 20:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Bragantino vs Fluminense",
+          "prop": "Menos de 3 goles",
+          "match": "Serie A",
+          "odd": 1.79,
+          "date": "Dec 03 · 00:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(JEO vs) Gamba Osaka",
+          "prop": "Más de 1 goles de Gamba Osaka",
+          "match": "AFC Champions Elite",
+          "odd": 1.54,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIE vs) Persib Bandung",
+          "prop": "Persib Bandung Gana y Menos de 2.5 goles",
+          "match": "AFC Champions 2",
+          "odd": 1.39,
+          "date": "Dec 02 · 10:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHI vs) New England Revolution",
+          "prop": "New England Revolution No pierde y Menos de 2.5 goles",
+          "match": "MLS",
+          "odd": 1.37,
+          "date": "Dec 03 · 00:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-03T01:02:26.096754+00:00"
+  "updated_at": "2026-12-03T05:35:35.884064+00:00"
 }
