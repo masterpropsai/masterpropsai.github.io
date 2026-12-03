@@ -23441,7 +23441,487 @@
           "result": "lost"
         }
       ]
+    },
+    {
+      "id": "SUN-S1 · 02/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 13.3,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "Tottenham vs Fulham",
+          "prop": "Menos de 1 goles",
+          "match": "Premier League",
+          "odd": 9.4,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "San Jose Earthquakes vs Houston Dynamo",
+          "prop": "Menos de 3.5 goles",
+          "match": "MLS",
+          "odd": 1.42,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H1 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 5.3,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 1 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 3.7,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(HOU vs) San Jose Earthquakes",
+          "prop": "Menos de 2 goles de San Jose Earthquakes",
+          "match": "MLS",
+          "odd": 1.43,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H2 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 4.6,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(HOU vs) San Jose Earthquakes",
+          "prop": "Menos de 1 goles de San Jose Earthquakes",
+          "match": "MLS",
+          "odd": 3.23,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOT vs) Fulham",
+          "prop": "HÁ Fulham +1.5",
+          "match": "Premier League",
+          "odd": 1.43,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H3 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.1,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "San Jose Earthquakes vs Houston Dynamo",
+          "prop": "Más de 3 goles",
+          "match": "MLS",
+          "odd": 2.22,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 2.75 goles",
+          "match": "Premier League",
+          "odd": 1.84,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H4 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.0,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(HOU vs) San Jose Earthquakes",
+          "prop": "Menos de 1.5 goles de San Jose Earthquakes",
+          "match": "MLS",
+          "odd": 1.87,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOT vs) Fulham",
+          "prop": "Más de 1 goles de Fulham",
+          "match": "Premier League",
+          "odd": 2.13,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H5 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 3.8,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Tottenham Gana y Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 2.08,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(HOU vs) San Jose Earthquakes",
+          "prop": "San Jose Earthquakes Total Par",
+          "match": "MLS",
+          "odd": 1.84,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-H6 · 02/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 3.7,
+      "publishedAt": "2026-12-02T09:08:16Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-02",
+      "legs": [
+        {
+          "player": "(HOU vs) San Jose Earthquakes",
+          "prop": "Más de 1.5 goles de San Jose Earthquakes",
+          "match": "MLS",
+          "odd": 1.84,
+          "date": "Dec 03 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "HÁ Tottenham -0.75",
+          "match": "Premier League",
+          "odd": 2.0,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S1 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 12.7,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Tottenham vs Fulham",
+          "prop": "Menos de 1 goles",
+          "match": "Premier League",
+          "odd": 8.55,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GAN vs) Phnom Penh Crown",
+          "prop": "HÁ Phnom Penh Crown +1.5",
+          "match": "AFC Champions 2",
+          "odd": 1.49,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S2 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 10.6,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Phnom Penh Crown vs Gangwon",
+          "prop": "Menos de 1 goles",
+          "match": "AFC Champions 2",
+          "odd": 7.28,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 2 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 1.46,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H1 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "won",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Kitchee vs Kuching",
+          "prop": "Menos de 2.5 goles",
+          "match": "AFC Champions 2",
+          "odd": 2.21,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOT vs) Fulham",
+          "prop": "Más de 1 goles de Fulham",
+          "match": "Premier League",
+          "odd": 2.15,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H2 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.6,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 1.5 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 2.0,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Menos de 1.5 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 2.28,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H3 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 4.4,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(KIT vs) Kuching",
+          "prop": "Más de 1.5 goles de Kuching",
+          "match": "AFC Champions 2",
+          "odd": 2.19,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "HÁ Tottenham -0.75",
+          "match": "Premier League",
+          "odd": 2.03,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H4 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 6,
+      "totalOdds": 4.1,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Tottenham vs Fulham",
+          "prop": "Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.97,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KUC vs) Kitchee",
+          "prop": "Gana Kitchee",
+          "match": "AFC Champions 2",
+          "odd": 2.1,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H5 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 5,
+      "totalOdds": 3.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(KUC vs) Kitchee",
+          "prop": "Menos de 1.5 goles de Kitchee",
+          "match": "AFC Champions 2",
+          "odd": 1.85,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Tottenham No pierde y Más de 3.5 goles",
+          "match": "Premier League",
+          "odd": 2.11,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-H6 · 03/12",
+      "tier": "hunter",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 6,
+      "totalOdds": 3.1,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-03",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Phnom Penh Crown vs Gangwon",
+          "prop": "Menos de 3 goles",
+          "match": "AFC Champions 2",
+          "odd": 1.72,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Más de 1.5 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 1.8,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-03T16:41:42.212756+00:00"
+  "updated_at": "2026-12-03T22:19:18.247489+00:00"
 }
