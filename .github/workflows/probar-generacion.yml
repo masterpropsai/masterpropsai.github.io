@@ -9,6 +9,10 @@ on:
         description: 'Modo estricto: solo selecciones con ventaja medida contra Pinnacle'
         type: boolean
         default: false
+      modo:
+        description: 'Variables extra, ej. MP_DUMP=1 o MP_GAMBETA=1'
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -30,6 +34,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           MP_ESTRICTO: ${{ inputs.estricto && '1' || '' }}
         run: |
-          python mp_build.py | grep -E 'ESTRICTO|ESPN|resolubles|combinadas|Total:|mp_build|Odds API|ligas activas|precio justo|datos sharp|descartados|Market'
+          export ${{ inputs.modo || 'MP_NADA=0' }}
+          python mp_build.py | grep -E 'DUMP|GAMBETA|ESTRICTO|ESPN|resolubles|combinadas|Total:|mp_build|Odds API|ligas activas|precio justo|datos sharp|descartados|Market'
           python mp_publish_coupons.py | tail -1
           python -c "import history_lib as h;t=h.parse_tickets(open('index.html',encoding='utf-8').read());import os;print(len(t),'billetes');assert len(t)>=5 or os.environ.get('MP_ESTRICTO')"

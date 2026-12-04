@@ -72,6 +72,18 @@ _pool = g.build_prop_pool
 
 def _pool_resoluble(*a, **k):
     props = _pool(*a, **k)
+    if os.environ.get('MP_DUMP') == '1':
+        import collections, re as _re
+        c = collections.Counter()
+        for p in props:
+            t = p.get('prop', '')
+            mk = p.get('match_key', '')
+            for n in sorted([g.short_name(x) for x in mk.split(' vs ')], key=len, reverse=True):
+                if n:
+                    t = t.replace(n, 'EQ')
+            c[(p.get('type_id'), _re.sub(r'-?\d+(\.\d+)?', 'N', t), 'gen' if not p.get('logo') and ' vs ' in p.get('player', '') and not p.get('player', '').startswith('(') else 'eq')] += 1
+        for (ty, t, cl), n in sorted(c.items(), key=lambda x: -x[1])[:70]:
+            print('DUMP %5d  tipo %-5s %-3s %s' % (n, ty, cl, t))
     ok = [p for p in props if mp_diario.resoluble(p.get('player', ''), p.get('prop', ''))]
     # Fuera las combinadas "X Gana y Mas de N goles" / "X No pierde y ..." (4-dic-2026). En 214
     # publicadas del 26-nov al 3-dic acertaron 22 % a cuota media 1,57: el texto no describe lo
