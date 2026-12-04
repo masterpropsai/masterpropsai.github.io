@@ -42,6 +42,25 @@ REGLAS = {
 T_LOCAL, T_EMPATE, T_VISITA, T_1X, T_12, T_X2, T_HCP1, T_HCP2, T_MAS, T_MENOS, T_AMBOS_SI = 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 180
 
 
+# Mismo club, nombre distinto entre Gambeta (The Odds API) y el feed de DBbet. Solo pares
+# comprobados a mano en una corrida real; no agregar por parecido.
+ALIAS = {
+    'rennes': 'Stade Rennais',
+    'basaksehir': 'Istanbul BFK',
+    'nec nijmegen': 'N.E.C.',
+    'erzurum bb': 'BB Erzurumspor',
+}
+
+
+def _nombres(n):
+    a = ALIAS.get((n or '').strip().lower())
+    return [n, a] if a else [n]
+
+
+def _par(parecido, nombre, del_feed):
+    return max(parecido(x, del_feed) for x in _nombres(nombre))
+
+
 def encendido():
     return os.environ.get('MP_GAMBETA', '') == '1'
 
@@ -72,7 +91,7 @@ def traer(ahora):
             if ts > ahora:
                 picks.append({'home': x.get('homeRaw') or x.get('home') or '', 'away': x.get('awayRaw') or x.get('away') or '',
                               'home_corto': x.get('home') or '', 'away_corto': x.get('away') or '',
-                              'ts': ts, 'rec': x.get('rec') or '', 'bvr': x.get('bvr') or 0, 'origen': 'publicado',
+                              'ts': ts, 'rec': x.get('rec') or '', 'bvr': x.get('bvr') or 0, 'origen': 'publicado', 'side': x.get('_recSide'),
                               'cuota_gambeta': x.get('odds')})
     except Exception as e:
         print('   GAMBETA: no pude leer el historial (%s)' % e)
@@ -82,7 +101,7 @@ def traer(ahora):
             ts = (x.get('ts') or 0) / 1000.0
             if ts > ahora:
                 picks.append({'home': x.get('home') or '', 'away': x.get('away') or '', 'home_corto': '', 'away_corto': '',
-                              'ts': ts, 'rec': x.get('rec') or '', 'bvr': x.get('bvr') or 0, 'origen': 'media',
+                              'ts': ts, 'rec': x.get('rec') or '', 'bvr': x.get('bvr') or 0, 'origen': 'media', 'side': x.get('side'),
                               'cuota_gambeta': x.get('odds')})
     except Exception as e:
         print('   GAMBETA: no pude leer los candidatos de confianza Media (%s)' % e)
@@ -102,12 +121,17 @@ def leer_rec(p):
             return 'home'
         if n in ('visitante',):
             return 'away'
+        hallados = set()
         for lado in ('home', 'away'):
             for k in (lado, lado + '_corto'):
                 v = (p.get(k) or '').strip().lower().rstrip('…').strip()
-                if v and (n == v or n.startswith(v) or v.startswith(n)):
-                    return lado
-        return None
+                # 'Osasuna' es 'CA Osasuna'; 'Akron Tolyatti' es 'FC Akron Tolyatti'
+                if v and (n == v or n.startswith(v) or v.startswith(n) or (len(n) >= 5 and n in v) or (len(v) >= 5 and v in n)):
+                    hallados.add(lado)
+        if len(hallados) == 1:
+            return hallados.pop()
+        # Sin nombre claro (o los dos equipos lo contienen): vale el lado que anoto Gambeta.
+        return p.get('side') if p.get('side') in ('home', 'away') and not hallados else None
 
     if low == 'empate':
         return 'empate', None, None
@@ -166,7 +190,7 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None):
                 continue
             t1, t2 = ev.get('opponent1NameLocalization', ''), ev.get('opponent2NameLocalization', '')
             for inv, (a, b) in ((False, (t1, t2)), (True, (t2, t1))):
-                s1, s2 = parecido(pk['home'], a), parecido(pk['away'], b)
+                s1, s2 = _par(parecido, pk['home'], a), _par(parecido, pk['away'], b)
                 if min(s1, s2) >= 0.6 and (mejor is None or s1 + s2 > mejor[0]):
                     mejor = (s1 + s2, gid, inv)
         if not mejor:
@@ -176,7 +200,7 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None):
                 if abs(c['ts'] - pk['ts']) > REGLAS['horas'] * 3600:
                     continue
                 for a, b in ((c['t1'], c['t2']), (c['t2'], c['t1'])):
-                    s1, s2 = parecido(pk['home'], a), parecido(pk['away'], b)
+                    s1, s2 = _par(parecido, pk['home'], a), _par(parecido, pk['away'], b)
                     if max(s1, s2) >= 0.6 and (cerca is None or s1 + s2 > cerca[0]):
                         cerca = (s1 + s2, c, min(s1, s2))
             if cerca:
