@@ -73,6 +73,13 @@ _pool = g.build_prop_pool
 def _pool_resoluble(*a, **k):
     props = _pool(*a, **k)
     ok = [p for p in props if mp_diario.resoluble(p.get('player', ''), p.get('prop', ''))]
+    # Fuera las combinadas "X Gana y Mas de N goles" / "X No pierde y ..." (4-dic-2026). En 214
+    # publicadas del 26-nov al 3-dic acertaron 22 % a cuota media 1,57: el texto no describe lo
+    # que la casa paga (la version "- No" del mercado se reescribia como "Gana y Menos de",
+    # que es otra apuesta). No vuelven hasta tener el texto verificado contra el cupon.
+    antes = len(ok)
+    ok = [p for p in ok if not mp_diario.es_combinada(p.get('prop', ''))]
+    print('     combinadas afuera: %d' % (antes - len(ok)))
     # Escudos de gambeta.ai (curados y optimizados) en lugar del logo de la casa, cuando el
     # equipo se reconoce con certeza; si no, queda el de la casa (27-nov-2026, Mauro).
     n = 0

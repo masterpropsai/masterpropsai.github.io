@@ -367,6 +367,14 @@ def resolver_prop(prop, r, local_name, visitor_name):
     return None
 
 
+_COMBINADA = re.compile(r"\b(Gana|No pierde) y (M[aá]s|Menos|Total)\b", re.I)
+
+
+def es_combinada(prop):
+    """'Equipo Gana y Mas de 2.5 goles', 'Equipo No pierde y Menos de 3.5 goles - No'..."""
+    return bool(_COMBINADA.search(prop or ''))
+
+
 def resoluble(player, prop):
     """Al generar: esta seleccion se va a poder resolver con marcador, entretiempo y goles?"""
     eq = equipos(player)
@@ -463,6 +471,8 @@ def resolver_dia(reg, now, solo_cruce=False):
             if r is None:
                 motivo('seleccion-no-resoluble')
                 continue
+            if r == 'push':
+                r = 'void'    # devolucion: el sitio la muestra como anulada, no como acierto
             nuevos[key] = {'result': r, 'player': leg['player'].replace('\n', ' '), 'prop': leg['prop'].replace('\n', ' ')}
     if solo_cruce or not nuevos:
         return info, False

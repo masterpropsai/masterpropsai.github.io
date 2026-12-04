@@ -130,21 +130,21 @@ def resolve_prop(prop, local_goals, visitor_goals, total, ht_local, ht_visitor,
         handicap = float(m_h.group(2))
         if team_num == 1:
             adjusted = local_goals + handicap
-            return 'won' if adjusted > visitor_goals else ('lost' if adjusted < visitor_goals else 'won')  # push = won
+            return 'won' if adjusted > visitor_goals else ('lost' if adjusted < visitor_goals else 'push')
         else:
             adjusted = visitor_goals + handicap
-            return 'won' if adjusted > local_goals else ('lost' if adjusted < local_goals else 'won')  # push = won
+            return 'won' if adjusted > local_goals else ('lost' if adjusted < local_goals else 'push')
 
     # === TOTAL MÁS/MENOS ===
     m_t = re.match(r'Total Más de \(([\d.]+)\)', p)
     if m_t:
         line = float(m_t.group(1))
-        return 'won' if total > line else ('lost' if total < line else 'won')
+        return 'won' if total > line else ('lost' if total < line else 'push')
 
     m_t = re.match(r'Total Menos de \(([\d.]+)\)', p)
     if m_t:
         line = float(m_t.group(1))
-        return 'won' if total < line else ('lost' if total > line else 'won')
+        return 'won' if total < line else ('lost' if total > line else 'push')
 
     # === TOTAL INDIVIDUAL ===
     m_ti = re.match(r'Total Individual ([12]) Más de \(([\d.]+)\)', p)
@@ -152,14 +152,14 @@ def resolve_prop(prop, local_goals, visitor_goals, total, ht_local, ht_visitor,
         team_num = int(m_ti.group(1))
         line = float(m_ti.group(2))
         goals = local_goals if team_num == 1 else visitor_goals
-        return 'won' if goals > line else ('lost' if goals < line else 'won')
+        return 'won' if goals > line else ('lost' if goals < line else 'push')
 
     m_ti = re.match(r'Total Individual ([12]) Menos de \(([\d.]+)\)', p)
     if m_ti:
         team_num = int(m_ti.group(1))
         line = float(m_ti.group(2))
         goals = local_goals if team_num == 1 else visitor_goals
-        return 'won' if goals < line else ('lost' if goals > line else 'won')
+        return 'won' if goals < line else ('lost' if goals > line else 'push')
 
     # === AMBOS ANOTAN ===
     if p == 'Ambos anotan - Sí':
@@ -530,20 +530,17 @@ def _asian_handicap(team_goals, other_goals, handicap):
         h2 = handicap + 0.25
         r1 = _asian_handicap(team_goals, other_goals, h1)
         r2 = _asian_handicap(team_goals, other_goals, h2)
-        if r1 == 'won' and r2 == 'won':
-            return 'won'
-        if r1 == 'lost' and r2 == 'lost':
-            return 'lost'
-        # Mixed: treat as won (half-win or half-push)
-        return 'won'
+        # Linea de cuarto: mitad y mitad. Media ganada cuenta como acierto; media perdida
+        # (una mitad pierde y la otra se devuelve) cuenta como fallo, nunca como acierto.
+        return 'lost' if 'lost' in (r1, r2) else 'won'
     # Integer or .5 handicap
     diff = team_goals + handicap - other_goals
     if diff > 0:
         return 'won'
     if diff < 0:
         return 'lost'
-    # diff == 0: push (only possible on integer handicaps)
-    return 'won'  # push = stake returned, treat as won
+    # diff == 0: la casa devuelve la apuesta. NO es un acierto (4-dic-2026: se contaba como ganada)
+    return 'push'
 
 
 def _asian_total(total, line, op):
@@ -559,20 +556,16 @@ def _asian_total(total, line, op):
         l2 = line + 0.25
         r1 = _asian_total(total, l1, op)
         r2 = _asian_total(total, l2, op)
-        if r1 == 'won' and r2 == 'won':
-            return 'won'
-        if r1 == 'lost' and r2 == 'lost':
-            return 'lost'
-        return 'won'  # mixed: half-win or half-push
+        return 'lost' if 'lost' in (r1, r2) else 'won'   # media perdida = fallo; media ganada = acierto
     # Integer or .5 line
     if op == '>':
         if total > line: return 'won'
         if total < line: return 'lost'
-        return 'won'  # push
+        return 'push'   # devolucion: ni acierto ni fallo
     else:  # '<'
         if total < line: return 'won'
         if total > line: return 'lost'
-        return 'won'  # push
+        return 'push'   # devolucion: ni acierto ni fallo
 
 
 def resolve_prop_v2(prop, local_goals, visitor_goals, total, ht_local, ht_visitor,
