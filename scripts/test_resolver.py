@@ -39,6 +39,17 @@ igual('prop: menos de 2 goles con 1-1', d.resolver_prop('Menos de 2 goles', r, '
 igual('prop: menos de 1 goles de A con 1-1', d.resolver_prop('Menos de 1 goles de A', r, 'A', 'B'), 'push')
 igual('prop: menos de 2.5 goles con 1-1', d.resolver_prop('Menos de 2.5 goles', r, 'A', 'B'), 'won')
 
+# Mercados del modo Gambeta: empate y doble oportunidad
+igual('empate con 1-1', d.resolver_prop('Empate', r, 'A', 'B'), 'won')
+igual('gana A o empate con 1-1', d.resolver_prop('Gana A o Empate', r, 'A', 'B'), 'won')
+igual('gana cualquiera con 1-1', d.resolver_prop('Gana cualquiera de los dos', r, 'A', 'B'), 'lost')
+r2 = dict(r, local_goals=0, visitor_goals=2)
+igual('empate con 0-2', d.resolver_prop('Empate', r2, 'A', 'B'), 'lost')
+igual('gana A o empate con 0-2', d.resolver_prop('Gana A o Empate', r2, 'A', 'B'), 'lost')
+igual('gana B o empate con 0-2', d.resolver_prop('Gana B o Empate', r2, 'A', 'B'), 'won')
+for pl, p in (('A vs B', 'Empate'), ('(BBB vs) Aaa', 'Gana Aaa o Empate'), ('A vs B', 'Gana cualquiera de los dos')):
+    igual('se puede cerrar: ' + p, d.resoluble(pl, p), True)
+
 for p in ('Chelsea Gana y Más de 2.5 goles', 'Bologna No pierde y Menos de 2.5 goles',
           'Cruz Azul No pierde y Más de 1.5 goles - No'):
     igual('combinada: ' + p, d.es_combinada(p), True)

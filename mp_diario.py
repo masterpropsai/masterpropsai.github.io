@@ -364,6 +364,16 @@ def resolver_prop(prop, r, local_name, visitor_name):
         return 'won' if (lg + vg) % 2 == 1 else 'lost'
     if p == 'Total Par':
         return 'won' if (lg + vg) % 2 == 0 else 'lost'
+    # Mercados que usa el modo Gambeta (4-dic-2026): empate y doble oportunidad.
+    if p == 'Empate':
+        return 'won' if lg == vg else 'lost'
+    if p == 'Gana cualquiera de los dos':
+        return 'won' if lg != vg else 'lost'
+    m = re.match(r'Gana (.+) o Empate$', p)
+    if m:
+        lado = ar._team_side(m.group(1), local_name, visitor_name)
+        if lado:
+            return 'won' if (lg >= vg if lado == 'local' else vg >= lg) else 'lost'
     return None
 
 

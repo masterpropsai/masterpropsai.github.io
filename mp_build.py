@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scr
 import escudos
 
 _fetch = g.fetch_events
+_eventos = {}         # sportEventId -> evento crudo del feed (lo usa el modo Gambeta)
 _por_link = {}        # link del evento -> (local, visitante, liga, logo1, logo2)
 _por_logo = {}        # logo de la casa -> (nombre del equipo en el feed, liga)
 
@@ -51,6 +52,7 @@ def _fetch_verificable(token):
         eid = mp_diario.buscar_par(t1, t2, ko)
         if eid:
             keep.append(e)
+            _eventos[e.get('sportEventId')] = e
             ids.add(eid)
             liga = e.get('tournamentNameLocalization', '')
             _por_link[e.get('link', '')] = (t1, t2, liga, (e.get('imageOpponent1') or [''])[0], (e.get('imageOpponent2') or [''])[0])
@@ -125,6 +127,12 @@ if mp_estricto.encendido():
         mp_estricto.solo_pinnacle(g.MarketIntel)
     g.build_tickets = mp_estricto.build_tickets
     print('MODO ESTRICTO encendido')
+
+# Modo Gambeta (MP_GAMBETA=1): billetes largos armados con los picks de gambeta.ai.
+import mp_gambeta
+if mp_gambeta.encendido():
+    mp_gambeta.instalar(g, _eventos, mp_diario.parecido, mp_diario.resoluble)
+    print('MODO GAMBETA encendido')
 
 t0 = time.time()
 g.main()
