@@ -30,6 +30,11 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scr
 import escudos
 
 _fetch = g.fetch_events
+_crudos = []          # todos los partidos de futbol del feed, con el motivo si quedaron afuera
+import mp_gambeta
+# El modo Gambeta mira 4 dias (los picks de Gambeta salen con varios dias de anticipacion y con
+# solo hoy y manana no alcanzan las selecciones para un billete de cuota x1000).
+VENTANA_H = mp_gambeta.REGLAS['ventana_h'] if mp_gambeta.encendido() else 54
 _eventos = {}         # sportEventId -> evento crudo del feed (lo usa el modo Gambeta)
 _por_link = {}        # link del evento -> (local, visitante, liga, logo1, logo2)
 _por_logo = {}        # logo de la casa -> (nombre del equipo en el feed, liga)
@@ -39,17 +44,24 @@ def _fetch_verificable(token):
     items = data['items'] if isinstance(data, dict) else data
     now = datetime.now(timezone.utc)
     keep, ids = [], set()
+    horas = VENTANA_H
     for e in items:
         ts = e.get('startDate') or 0
         if e.get('sportId') != 1 or not ts:
             continue
         ko = datetime.fromtimestamp(ts, tz=timezone.utc)
-        if ko < now or ko > now + timedelta(hours=54):
-            continue
         t1, t2 = e.get('opponent1NameLocalization', ''), e.get('opponent2NameLocalization', '')
+        crudo = {'t1': t1, 't2': t2, 'ts': ts, 'liga': e.get('tournamentNameLocalization', ''), 'motivo': 'ok'}
+        _crudos.append(crudo)
+        if ko < now or ko > now + timedelta(hours=horas):
+            crudo['motivo'] = 'fuera de la ventana de %d h' % horas
+            continue
         if not g.is_tournament_allowed(e.get('tournamentNameLocalization', ''), t1, t2):
+            crudo['motivo'] = 'liga fuera de la lista permitida'
             continue
         eid = mp_diario.buscar_par(t1, t2, ko)
+        if not eid:
+            crudo['motivo'] = 'ESPN no tiene ese partido (no se podria cerrar)'
         if eid:
             keep.append(e)
             _eventos[e.get('sportEventId')] = e
@@ -60,6 +72,10 @@ def _fetch_verificable(token):
                 if img:
                     _por_logo[g.LOGO_BASE + img[0]] = (nombre, liga)
     print('ESPN: %d partidos verificables de %d eventos del feed' % (len(keep), len(items)))
+    if _crudos:
+        lejos = max(c['ts'] for c in _crudos)
+        print('ESPN: el feed trae %d partidos de futbol, hasta %.0f h adelante; ventana usada %d h'
+              % (len(_crudos), (lejos - now.timestamp()) / 3600.0, horas))
     json.dump(sorted(ids), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '.espn_ok.json'), 'w'))
     if isinstance(data, dict):
         data['items'] = keep
@@ -129,9 +145,18 @@ if mp_estricto.encendido():
     print('MODO ESTRICTO encendido')
 
 # Modo Gambeta (MP_GAMBETA=1): billetes largos armados con los picks de gambeta.ai.
-import mp_gambeta
 if mp_gambeta.encendido():
-    mp_gambeta.instalar(g, _eventos, mp_diario.parecido, mp_diario.resoluble)
+    mp_gambeta.instalar(g, _eventos, mp_diario.parecido, mp_diario.resoluble, _crudos)
+    # La tanda larga (megalodones y whales) abarca toda la ventana, no solo hoy y manana.
+    _bpp = g.build_prop_pool
+
+    def _pool_largo(data, start_ts_min=None, start_ts_max=None, day_label=None):
+        if day_label == 'weekend' and start_ts_min is not None:
+            start_ts_max = max(start_ts_max or 0, time.time() + VENTANA_H * 3600)
+        return _bpp(data, start_ts_min=start_ts_min, start_ts_max=start_ts_max, day_label=day_label)
+
+    _pool_largo._intel = getattr(_bpp, '_intel', None)
+    g.build_prop_pool = _pool_largo
     print('MODO GAMBETA encendido')
 
 t0 = time.time()

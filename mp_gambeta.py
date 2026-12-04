@@ -30,6 +30,7 @@ CANDIDATOS = 'https://apuestas-api.mauro-union10.workers.dev/mp-candidatos'
 REGLAS = {
     'cuota_min': 1.40,
     'cuota_max': 3.30,
+    'ventana_h': 100,           # los billetes largos miran 4 dias
     'horas': 3,                 # diferencia maxima de horario entre Gambeta y el feed
     'max_patas': 15,
     'intentos': 4000,
@@ -145,7 +146,7 @@ def _cuota(evento, tipo, param=None):
     return None, None
 
 
-def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
+def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None):
     """Cada pick de Gambeta -> seleccion lista para el billete (con la cuota de DBbet)."""
     por_juego = {}
     for p in pool:
@@ -169,12 +170,29 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
                 if min(s1, s2) >= 0.6 and (mejor is None or s1 + s2 > mejor[0]):
                     mejor = (s1 + s2, gid, inv)
         if not mejor:
-            cerca = [e for e in eventos.values() if abs((e.get('startDate') or 0) - pk['ts']) <= REGLAS['horas'] * 3600]
-            if pk['ts'] - ahora > 54 * 3600:
-                fuera('partido de mas adelante (fuera de las 54 h)')
+            # Por que no cruzo: se busca el partido en TODO el feed, tambien entre los descartados.
+            motivo, cerca = 'no esta en el feed de DBbet', None
+            for c in crudos or []:
+                if abs(c['ts'] - pk['ts']) > REGLAS['horas'] * 3600:
+                    continue
+                for a, b in ((c['t1'], c['t2']), (c['t2'], c['t1'])):
+                    s1, s2 = parecido(pk['home'], a), parecido(pk['away'], b)
+                    if max(s1, s2) >= 0.6 and (cerca is None or s1 + s2 > cerca[0]):
+                        cerca = (s1 + s2, c, min(s1, s2))
+            if cerca:
+                c = cerca[1]
+                if cerca[2] < 0.6:
+                    motivo = 'un nombre no coincide'
+                elif c['motivo'] == 'ok':
+                    motivo = 'el partido no esta en la tanda de ese dia'
+                else:
+                    motivo = c['motivo']
+                sin_cruce.append('%s vs %s -> feed: %s vs %s [%s] | %s' % (pk['home'], pk['away'], c['t1'], c['t2'], c['liga'][:24], motivo))
+            elif pk['ts'] - ahora > REGLAS['ventana_h'] * 3600:
+                motivo = 'partido de mas adelante (fuera de la ventana)'
             else:
-                fuera('partido que no esta entre los verificables del feed')
-                sin_cruce.append('%s vs %s (%d partidos del feed a esa hora)' % (pk['home'], pk['away'], len(cerca)))
+                sin_cruce.append('%s vs %s -> %s' % (pk['home'], pk['away'], motivo))
+            fuera(motivo)
             continue
         _, gid, inv = mejor
         ev, molde = eventos[gid], por_juego[gid]
@@ -255,7 +273,7 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
     print('   GAMBETA: %d picks de Gambeta en la ventana -> %d selecciones cruzadas con DBbet' % (len(picks), len(out)))
     for m, n in sorted(motivos.items(), key=lambda x: -x[1]):
         print('   GAMBETA   afuera %d: %s' % (n, m))
-    for x in sin_cruce[:12]:
+    for x in sin_cruce[:30]:
         print('   GAMBETA   sin cruce: %s' % x)
     for s in sorted(out, key=lambda s: s['kick']):
         print('   GAMBETA   + %-34s | %-30s | cuota %.2f | %s bvr %s'
@@ -318,7 +336,7 @@ def armar(sel, rnd=None):
     return tickets
 
 
-def instalar(g, eventos, parecido, resoluble=None):
+def instalar(g, eventos, parecido, resoluble=None, crudos=None):
     """Reemplaza generate_live.build_tickets. `eventos` = {sportEventId: evento del feed}."""
     import time
     cache = {}
@@ -326,6 +344,6 @@ def instalar(g, eventos, parecido, resoluble=None):
     def build_tickets(pool):
         if 'picks' not in cache:
             cache['picks'] = traer(time.time())
-        return armar(cruzar(cache['picks'], pool, eventos, g, parecido, resoluble))
+        return armar(cruzar(cache['picks'], pool, eventos, g, parecido, resoluble, crudos))
 
     g.build_tickets = build_tickets
