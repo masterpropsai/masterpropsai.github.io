@@ -106,6 +106,14 @@ def _pool_resoluble(*a, **k):
 
 g.build_prop_pool = _pool_resoluble
 
+# Modo estricto (MP_ESTRICTO=1): solo selecciones con ventaja medida contra Pinnacle.
+import mp_estricto
+if mp_estricto.encendido():
+    if getattr(g, 'HAS_INTEL', False):
+        mp_estricto.solo_pinnacle(g.MarketIntel)
+    g.build_tickets = mp_estricto.build_tickets
+    print('MODO ESTRICTO encendido')
+
 t0 = time.time()
 g.main()
 print('mp_build OK in %.1fs' % (time.time() - t0))
