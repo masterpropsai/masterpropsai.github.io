@@ -150,7 +150,9 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
     por_juego = {}
     for p in pool:
         por_juego.setdefault(p.get('game_id'), p)       # una seleccion cualquiera del partido: molde
-    motivos, sel = {}, {}
+    motivos, sel, sin_cruce = {}, {}, []
+    import time as _t
+    ahora = _t.time()
 
     def fuera(m):
         motivos[m] = motivos.get(m, 0) + 1
@@ -167,7 +169,12 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
                 if min(s1, s2) >= 0.6 and (mejor is None or s1 + s2 > mejor[0]):
                     mejor = (s1 + s2, gid, inv)
         if not mejor:
-            fuera('partido que no esta en el feed de hoy y mañana')
+            cerca = [e for e in eventos.values() if abs((e.get('startDate') or 0) - pk['ts']) <= REGLAS['horas'] * 3600]
+            if pk['ts'] - ahora > 54 * 3600:
+                fuera('partido de mas adelante (fuera de las 54 h)')
+            else:
+                fuera('partido que no esta entre los verificables del feed')
+                sin_cruce.append('%s vs %s (%d partidos del feed a esa hora)' % (pk['home'], pk['away'], len(cerca)))
             continue
         _, gid, inv = mejor
         ev, molde = eventos[gid], por_juego[gid]
@@ -248,6 +255,8 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None):
     print('   GAMBETA: %d picks de Gambeta en la ventana -> %d selecciones cruzadas con DBbet' % (len(picks), len(out)))
     for m, n in sorted(motivos.items(), key=lambda x: -x[1]):
         print('   GAMBETA   afuera %d: %s' % (n, m))
+    for x in sin_cruce[:12]:
+        print('   GAMBETA   sin cruce: %s' % x)
     for s in sorted(out, key=lambda s: s['kick']):
         print('   GAMBETA   + %-34s | %-30s | cuota %.2f | %s bvr %s'
               % (s['player'][:34], s['prop'][:30], s['odd'], s['gambeta'], s['bvr']))
