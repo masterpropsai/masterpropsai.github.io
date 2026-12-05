@@ -213,6 +213,8 @@ ALLOWED_TOURNAMENT_PATTERNS = [
     'portugal. liga portugal',
     # Turquía
     'turkey. super lig',
+    'turkey. superliga',                  # asi lo escribe hoy el feed (5-dic-2026): 'super lig' no lo agarraba
+    'australia. a league', 'australia. a-league',   # A-League (5-dic-2026, Mauro: Gambeta publica picks ahi)
     # Bélgica
     'belgium. jupiler',
     'belgium. pro league',
