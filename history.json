@@ -24007,7 +24007,5071 @@
           "result": "lost"
         }
       ]
+    },
+    {
+      "id": "SUN-M1 · 03/12",
+      "tier": "megalodon",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 2387.0,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Menos de 2 goles",
+          "match": "Ligue 1",
+          "odd": 4.89,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 3.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 3.0,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Menos de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 2.55,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "HÁ Roma -1.5",
+          "match": "Serie A",
+          "odd": 2.85,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ARM vs) Dynamo Dresden",
+          "prop": "Menos de 1 goles de Dynamo Dresden",
+          "match": "Bundesliga",
+          "odd": 1.89,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Menos de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.9,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Menos de 2.5 goles",
+          "match": "La Liga",
+          "odd": 1.84,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Menos de 1.5 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.51,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Menos de 1.5 goles de West Ham",
+          "match": "Championship",
+          "odd": 1.65,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "Menos de 3 goles",
+          "match": "Liga MX",
+          "odd": 1.36,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-M1 · 03/12",
+      "tier": "megalodon",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 1506.4,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Menos de 1 goles de Roma",
+          "match": "Serie A",
+          "odd": 4.5,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KIT vs) Kuching",
+          "prop": "Gana Kuching",
+          "match": "AFC Champions 2",
+          "odd": 3.0,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sporting Clube de Portugal vs Marítimo",
+          "prop": "Menos de 2.5 goles",
+          "match": "Primeira Liga",
+          "odd": 2.8,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "Menos de 3 goles de Bayern Múnich",
+          "match": "Bundesliga",
+          "odd": 2.05,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Tottenham vs Fulham",
+          "prop": "Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.97,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Gana Viking",
+          "match": "Eliteserien",
+          "odd": 1.94,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Menos de 2.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.67,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Menos de 1.5 goles de West Ham",
+          "match": "Championship",
+          "odd": 1.65,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "Más de 0.5 goles de Kawasaki Frontale",
+          "match": "J-League",
+          "odd": 1.42,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Menos de 2.5 goles de Groningen",
+          "match": "Eredivisie",
+          "odd": 1.3,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W1 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 933.2,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Menos de 1 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 8.1,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Arminia Bielefeld",
+          "prop": "Menos de 1.5 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 2.03,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "HÁ Tokyo -1",
+          "match": "J-League",
+          "odd": 2.11,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "HÁ Roma -1",
+          "match": "Serie A",
+          "odd": 2.14,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Menos de 4.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.63,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 2.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.72,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen 0",
+          "match": "Eredivisie",
+          "odd": 1.66,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Más de 0.5 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.33,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "HÁ Espanyol +1",
+          "match": "La Liga",
+          "odd": 1.43,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Más de 1 goles de West Ham",
+          "match": "Championship",
+          "odd": 1.42,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W1 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 590.7,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Menos de 1 goles",
+          "match": "Bundesliga",
+          "odd": 9.9,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "1st Half < 2nd Half",
+          "match": "Premier League",
+          "odd": 2.11,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Menos de 4.5 goles",
+          "match": "Eliteserien",
+          "odd": 2.11,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Más de 5.5 goles",
+          "match": "Serie A",
+          "odd": 1.9,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KUC vs) Kitchee",
+          "prop": "Más de 1.5 goles de Kitchee",
+          "match": "AFC Champions 2",
+          "odd": 1.8,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "HÁ West Ham 0",
+          "match": "Championship",
+          "odd": 1.63,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Más de 0.5 goles de Toulouse",
+          "match": "Ligue 1",
+          "odd": 1.38,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar Gana y Más de 5.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.3,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Más de 2.25 goles",
+          "match": "J-League",
+          "odd": 1.34,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W2 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 506.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Sporting Clube de Portugal vs Marítimo",
+          "prop": "Menos de 2 goles",
+          "match": "Primeira Liga",
+          "odd": 5.01,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BAY vs) Paderborn 07",
+          "prop": "Menos de 0.5 goles de Paderborn 07",
+          "match": "Bundesliga",
+          "odd": 2.3,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Más de 1.5 goles de Telstar",
+          "match": "Eredivisie",
+          "odd": 1.98,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Más de 1.5 goles de West Ham",
+          "match": "Championship",
+          "odd": 2.12,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KIT vs) Kuching",
+          "prop": "Menos de 1.5 goles de Kuching",
+          "match": "AFC Champions 2",
+          "odd": 1.58,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Menos de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.7,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Tokyo vs Kawasaki Frontale",
+          "prop": "Más de 2.5 goles",
+          "match": "J-League",
+          "odd": 1.51,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Menos de 4 goles",
+          "match": "Ligue 1",
+          "odd": 1.45,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Menos de 2.5 goles de Roma",
+          "match": "Serie A",
+          "odd": 1.36,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MON vs) Guadalajara",
+          "prop": "Más de 0.5 goles de Guadalajara",
+          "match": "Liga MX",
+          "odd": 1.31,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W3 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 464.3,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 1 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 3.7,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Menos de 2.5 goles",
+          "match": "Bundesliga",
+          "odd": 2.14,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "HÁ Telstar 0",
+          "match": "Eredivisie",
+          "odd": 2.22,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Más de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.88,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 2.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.72,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Kitchee vs Kuching",
+          "prop": "Más de 2.5 goles",
+          "match": "AFC Champions 2",
+          "odd": 1.6,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "HÁ PSG -1",
+          "match": "Ligue 1",
+          "odd": 1.76,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "Menos de 1.5 goles de Kawasaki Frontale",
+          "match": "J-League",
+          "odd": 1.38,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "HÁ Espanyol +1",
+          "match": "La Liga",
+          "odd": 1.43,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "Más de 2 goles",
+          "match": "Liga MX",
+          "odd": 1.47,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W2 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 441.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Arminia Bielefeld vs Dynamo Dresden",
+          "prop": "Menos de 1 goles",
+          "match": "Bundesliga",
+          "odd": 9.7,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Total Par",
+          "match": "La Liga",
+          "odd": 1.82,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Más de 3.25 goles",
+          "match": "Ligue 1",
+          "odd": 1.9,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MON vs) Guadalajara",
+          "prop": "Guadalajara No pierde y Más de 1.5 goles",
+          "match": "Liga MX",
+          "odd": 1.99,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Más de 1.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.6,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Más de 2.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.52,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Menos de 2 goles de Molde",
+          "match": "Eliteserien",
+          "odd": 1.45,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Menos de 2.5 goles de Roma",
+          "match": "Serie A",
+          "odd": 1.36,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "HÁ Krylia Sovetov +0.75",
+          "match": "Premier League",
+          "odd": 1.38,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W4 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 408.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Bayern Múnich vs Paderborn 07",
+          "prop": "Menos de 3 goles",
+          "match": "Bundesliga",
+          "odd": 3.71,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KIT vs) Kuching",
+          "prop": "Más de 1.5 goles de Kuching",
+          "match": "AFC Champions 2",
+          "odd": 2.19,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Más de 4.5 goles",
+          "match": "Eliteserien",
+          "odd": 2.28,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "Más de 0.5 goles de Marítimo",
+          "match": "Primeira Liga",
+          "odd": 2.02,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOT vs) Fulham",
+          "prop": "Más de 0.5 goles de Fulham",
+          "match": "Premier League",
+          "odd": 1.51,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Más de 1.5 goles de Tokyo",
+          "match": "J-League",
+          "odd": 1.58,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Más de 1.5 goles de Groningen",
+          "match": "Eredivisie",
+          "odd": 1.71,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Menos de 1.5 goles de Toulouse",
+          "match": "Ligue 1",
+          "odd": 1.4,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Más de 0.5 goles de Monterrey",
+          "match": "Liga MX",
+          "odd": 1.31,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Más de 0.5 goles de Bologna",
+          "match": "Serie A",
+          "odd": 1.46,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W3 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 384.7,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(DYN vs) Arminia Bielefeld",
+          "prop": "Menos de 1 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 3.9,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Más de 2.5 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 2.03,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "HÁ Sporting Clube de Portugal -2",
+          "match": "Primeira Liga",
+          "odd": 1.82,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +1",
+          "match": "Ligue 1",
+          "odd": 2.1,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Menos de 1.5 goles de Deportivo Alaves",
+          "match": "La Liga",
+          "odd": 1.73,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Más de 1.5 goles de Roma",
+          "match": "Serie A",
+          "odd": 1.64,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "HÁ Kawasaki Frontale +1",
+          "match": "J-League",
+          "odd": 1.7,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Más de 0.5 goles de Krylia Sovetov",
+          "match": "Premier League",
+          "odd": 1.37,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Más de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.48,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Más de 0.5 goles de Sheffield United",
+          "match": "Championship",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W4 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 351.7,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Menos de 1 goles de Molde",
+          "match": "Eliteserien",
+          "odd": 3.1,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "HÁ Bayern Múnich -2.5",
+          "match": "Bundesliga",
+          "odd": 2.13,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "HÁ Telstar 0",
+          "match": "Eredivisie",
+          "odd": 2.22,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "Más de 1 goles de Kawasaki Frontale",
+          "match": "J-League",
+          "odd": 1.9,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Menos de 2.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.67,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +2.5",
+          "match": "Primeira Liga",
+          "odd": 1.62,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +1",
+          "match": "Serie A",
+          "odd": 1.73,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.38,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Más de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.33,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "Más de 2 goles",
+          "match": "Liga MX",
+          "odd": 1.47,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W5 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 324.3,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Menos de 1 goles",
+          "match": "Premier League",
+          "odd": 6.41,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Más de 1.5 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 2.01,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal No pierde y Más de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.86,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen -0.25",
+          "match": "Eredivisie",
+          "odd": 1.91,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Menos de 3.75 goles",
+          "match": "Ligue 1",
+          "odd": 1.64,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Sheffield United No pierde y Menos de 4.5 goles",
+          "match": "Championship",
+          "odd": 1.77,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +1.5",
+          "match": "Eliteserien",
+          "odd": 1.38,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Bologna vs Roma",
+          "prop": "Más de 2 goles",
+          "match": "Serie A",
+          "odd": 1.32,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Más de 2.25 goles",
+          "match": "J-League",
+          "odd": 1.34,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W5 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 303.0,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Menos de 1 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 5.2,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "Más de 1.5 goles de VfL Osnabruck",
+          "match": "Bundesliga",
+          "odd": 2.02,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Más de 1 goles de Bologna",
+          "match": "Serie A",
+          "odd": 2.0,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Más de 1 goles de Toulouse",
+          "match": "Ligue 1",
+          "odd": 1.95,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Más de 1.5 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 1.52,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "HÁ Dynamo Makhachkala 0",
+          "match": "Premier League",
+          "odd": 1.8,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 2 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.35,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Más de 1 goles de West Ham",
+          "match": "Championship",
+          "odd": 1.42,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Más de 1 goles de Deportivo Alaves",
+          "match": "La Liga",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W6 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 288.0,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Arminia Bielefeld vs Dynamo Dresden",
+          "prop": "Menos de 2 goles",
+          "match": "Bundesliga",
+          "odd": 3.14,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Más de 2.5 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 2.03,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "HÁ Sporting Clube de Portugal -2",
+          "match": "Primeira Liga",
+          "odd": 1.82,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +1",
+          "match": "Ligue 1",
+          "odd": 2.1,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Gana Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 1.59,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Más de 1.5 goles de Tottenham",
+          "match": "Premier League",
+          "odd": 1.8,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen 0",
+          "match": "Eredivisie",
+          "odd": 1.66,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "HÁ Kawasaki Frontale +1.5",
+          "match": "J-League",
+          "odd": 1.45,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Más de 0.5 goles de Sheffield United",
+          "match": "Championship",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Bologna vs Roma",
+          "prop": "Más de 2 goles",
+          "match": "Serie A",
+          "odd": 1.32,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W7 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 241.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "Menos de 1 goles",
+          "match": "Liga MX",
+          "odd": 7.2,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Ninguno Anota próximo gol (3)",
+          "match": "Championship",
+          "odd": 1.84,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Energie Cottbus No pierde y Menos de 3.5 goles",
+          "match": "Bundesliga",
+          "odd": 2.24,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Más de 2.75 goles",
+          "match": "Eredivisie",
+          "odd": 1.58,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(FUL vs) Tottenham",
+          "prop": "Menos de 2.75 goles",
+          "match": "Premier League",
+          "odd": 1.77,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GAN vs) Phnom Penh Crown",
+          "prop": "HÁ Phnom Penh Crown +1.5",
+          "match": "AFC Champions 2",
+          "odd": 1.49,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Menos de 3.75 goles",
+          "match": "J-League",
+          "odd": 1.46,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Bologna No pierde y Más de 3.5 goles",
+          "match": "Serie A",
+          "odd": 1.34,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W8 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 236.2,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Menos de 1 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 4.9,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "HÁ Energie Cottbus 0",
+          "match": "Bundesliga",
+          "odd": 1.86,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Más de 3.25 goles",
+          "match": "Eredivisie",
+          "odd": 1.97,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham No pierde y Más de 3.5 goles",
+          "match": "Championship",
+          "odd": 1.84,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Más de 2 goles",
+          "match": "Premier League",
+          "odd": 1.62,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Más de 2 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 1.6,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +2",
+          "match": "Ligue 1",
+          "odd": 1.36,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "HÁ Tokyo -0.25",
+          "match": "J-League",
+          "odd": 1.47,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves No pierde y Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.38,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W6 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 221.2,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Menos de 1 goles de Tokyo",
+          "match": "J-League",
+          "odd": 4.15,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "Más de 1.5 goles de VfL Osnabruck",
+          "match": "Bundesliga",
+          "odd": 2.02,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Más de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 2.16,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Monterrey No pierde y Menos de 3.5 goles",
+          "match": "Liga MX",
+          "odd": 1.88,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves No pierde y Menos de 3.5 goles",
+          "match": "La Liga",
+          "odd": 1.65,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +1.25",
+          "match": "Serie A",
+          "odd": 1.57,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Más de 2.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.44,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +3",
+          "match": "Primeira Liga",
+          "odd": 1.34,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Más de 3 goles",
+          "match": "Eliteserien",
+          "odd": 1.3,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W9 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 210.1,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Menos de 0.5 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 6.7,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Primero en (2) goles - Ninguno",
+          "match": "Premier League",
+          "odd": 2.12,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Energie Cottbus No pierde y Más de 1.5 goles",
+          "match": "Bundesliga",
+          "odd": 1.81,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Sheffield United No pierde y Menos de 1.5 goles",
+          "match": "Championship",
+          "odd": 1.61,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Molde Total Par",
+          "match": "Eliteserien",
+          "odd": 1.8,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +2.75",
+          "match": "Primeira Liga",
+          "odd": 1.46,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo Gana y Más de 3.5 goles",
+          "match": "J-League",
+          "odd": 1.37,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Más de 1.75 goles",
+          "match": "La Liga",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W10 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 205.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Menos de 1 goles de Molde",
+          "match": "Eliteserien",
+          "odd": 3.1,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Más de 1.5 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 2.01,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Más de 2 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 1.96,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "HÁ Sheffield United 0",
+          "match": "Championship",
+          "odd": 2.17,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +1",
+          "match": "Serie A",
+          "odd": 1.73,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Más de 1 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.64,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Más de 1.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.39,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +3",
+          "match": "Primeira Liga",
+          "odd": 1.34,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "HÁ Deportivo Alaves 0",
+          "match": "La Liga",
+          "odd": 1.47,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W7 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 183.5,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Menos de 2 goles",
+          "match": "Bundesliga",
+          "odd": 3.42,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Total Impar",
+          "match": "Serie A",
+          "odd": 1.87,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Anota próximo gol (1)",
+          "match": "Premier League",
+          "odd": 2.04,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Menos de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 2.04,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar Total Par",
+          "match": "Eredivisie",
+          "odd": 1.77,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Espanyol No pierde y Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 1.55,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Más de 1.5 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 1.4,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Menos de 3.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.35,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham Gana y Más de 3.5 goles",
+          "match": "Championship",
+          "odd": 1.33,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W8 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 172.6,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Bayern Múnich vs Paderborn 07",
+          "prop": "Menos de 3 goles",
+          "match": "Bundesliga",
+          "odd": 3.71,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Total Par",
+          "match": "Eliteserien",
+          "odd": 1.83,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo No pierde y Menos de 3.5 goles",
+          "match": "J-League",
+          "odd": 1.99,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Más de 2.25 goles",
+          "match": "La Liga",
+          "odd": 1.81,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala No pierde y Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.57,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Primero en (3) goles - Ninguno",
+          "match": "Eredivisie",
+          "odd": 1.56,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Sporting Clube de Portugal vs Marítimo",
+          "prop": "Más de 2.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.42,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Más de 0.5 goles de Bologna",
+          "match": "Serie A",
+          "odd": 1.46,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Más de 1.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.39,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W11 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 151.5,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Molde vs Viking",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 3.28,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOK vs) Kawasaki Frontale",
+          "prop": "Más de 1.5 goles de Kawasaki Frontale",
+          "match": "J-League",
+          "odd": 2.64,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ARM vs) Dynamo Dresden",
+          "prop": "Más de 1 goles de Dynamo Dresden",
+          "match": "Bundesliga",
+          "odd": 1.82,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Bologna vs Roma",
+          "prop": "Total Impar",
+          "match": "Serie A",
+          "odd": 1.86,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KIT vs) Kuching",
+          "prop": "Más de 1 goles de Kuching",
+          "match": "AFC Champions 2",
+          "odd": 1.52,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Sheffield United Total Par",
+          "match": "Championship",
+          "odd": 1.71,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOT vs) Fulham",
+          "prop": "HÁ Fulham +1.5",
+          "match": "Premier League",
+          "odd": 1.4,
+          "date": "Dec 03 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Anota próximo gol (1)",
+          "match": "Ligue 1",
+          "odd": 1.42,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W10 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 145.3,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Menos de 0.5 goles de Telstar",
+          "match": "Eredivisie",
+          "odd": 4.0,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "HÁ Red Bull Salzburg -1",
+          "match": "Bundesliga",
+          "odd": 2.23,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "Primero en (2) goles - Ninguno",
+          "match": "Liga MX",
+          "odd": 2.18,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves Gana y Más de 5.5 goles",
+          "match": "La Liga",
+          "odd": 1.73,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Ninguno Anota próximo gol (4)",
+          "match": "J-League",
+          "odd": 1.61,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +1.25",
+          "match": "Eliteserien",
+          "odd": 1.43,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Gana y Más de 4.5 goles",
+          "match": "Premier League",
+          "odd": 1.4,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma No pierde y Menos de 3.5 goles",
+          "match": "Serie A",
+          "odd": 1.34,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W11 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 121.5,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "HÁ Deportivo Alaves -1.5",
+          "match": "La Liga",
+          "odd": 3.64,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Arminia Bielefeld vs Dynamo Dresden",
+          "prop": "Más de 3 goles",
+          "match": "Bundesliga",
+          "odd": 2.06,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Monterrey No pierde y Más de 4.5 goles",
+          "match": "Liga MX",
+          "odd": 2.18,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham Anota próximo gol (1)",
+          "match": "Championship",
+          "odd": 1.8,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Menos de 2.5 goles",
+          "match": "Serie A",
+          "odd": 1.53,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen Gana y Más de 4.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.34,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Menos de 3.75 goles",
+          "match": "J-League",
+          "odd": 1.46,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Menos de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.38,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "WKD-W12 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Wkd · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 119.4,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Menos de 2 goles",
+          "match": "Eredivisie",
+          "odd": 4.42,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "Arminia Bielefeld vs Dynamo Dresden",
+          "prop": "Más de 3 goles",
+          "match": "Bundesliga",
+          "odd": 2.06,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala No pierde y Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.98,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MON vs) Guadalajara",
+          "prop": "Guadalajara No pierde y Menos de 1.5 goles",
+          "match": "Liga MX",
+          "odd": 1.71,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Anota próximo gol (1)",
+          "match": "Serie A",
+          "odd": 1.52,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PHN vs) Gangwon",
+          "prop": "Menos de 2.5 goles de Gangwon",
+          "match": "AFC Champions 2",
+          "odd": 1.42,
+          "date": "Dec 03 · 12:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Menos de 5.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.37,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Toulouse No pierde y Menos de 1.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.31,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-W12 · 03/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 116.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Bayern Múnich vs Paderborn 07",
+          "prop": "Menos de 2.5 goles",
+          "match": "Bundesliga",
+          "odd": 4.47,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Menos de 2.25 goles",
+          "match": "Liga MX",
+          "odd": 1.94,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar Total Impar",
+          "match": "Eredivisie",
+          "odd": 1.92,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Más de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.69,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo Gana y Menos de 2.5 goles",
+          "match": "J-League",
+          "odd": 1.57,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "HÁ Sheffield United +0.75",
+          "match": "Championship",
+          "odd": 1.4,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal No pierde y Más de 2.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.34,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves No pierde y Menos de 2.5 goles",
+          "match": "La Liga",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S1 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 91.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Menos de 1.5 goles",
+          "match": "Eredivisie",
+          "odd": 5.28,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "HÁ Energie Cottbus 0",
+          "match": "Bundesliga",
+          "odd": 1.86,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "HÁ Espanyol +0.25",
+          "match": "La Liga",
+          "odd": 2.19,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham No pierde y Menos de 4.5 goles",
+          "match": "Championship",
+          "odd": 1.52,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Más de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.59,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Más de 3.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.3,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Más de 1.75 goles",
+          "match": "Liga MX",
+          "odd": 1.36,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S2 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 86.0,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen -1.5",
+          "match": "Eredivisie",
+          "odd": 3.82,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Más de 3 goles",
+          "match": "Bundesliga",
+          "odd": 1.94,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Total Par",
+          "match": "Primeira Liga",
+          "odd": 1.84,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Menos de 3.25 goles",
+          "match": "J-League",
+          "odd": 1.75,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Total Par",
+          "match": "Premier League",
+          "odd": 1.74,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Más de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.4,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "HÁ Roma -0.25",
+          "match": "Serie A",
+          "odd": 1.48,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S3 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 82.2,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Menos de 1.5 goles",
+          "match": "La Liga",
+          "odd": 3.23,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "HÁ VfL Osnabruck 0",
+          "match": "Bundesliga",
+          "odd": 1.87,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham Anota próximo gol (2)",
+          "match": "Championship",
+          "odd": 2.3,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo Gana y Más de 4.5 goles",
+          "match": "J-League",
+          "odd": 1.58,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Menos de 3.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.64,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "HÁ PSG -0.25",
+          "match": "Ligue 1",
+          "odd": 1.32,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Menos de 4.25 goles",
+          "match": "Eredivisie",
+          "odd": 1.31,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Gana y Más de 3.5 goles",
+          "match": "Premier League",
+          "odd": 1.32,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S4 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 77.0,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 3.61,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Monterrey vs Guadalajara",
+          "prop": "1st Half < 2nd Half",
+          "match": "Liga MX",
+          "odd": 2.07,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "HÁ West Ham -0.25",
+          "match": "Championship",
+          "odd": 1.87,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Menos de 1.5 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 1.73,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Menos de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.57,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo Gana y Más de 3.5 goles",
+          "match": "J-League",
+          "odd": 1.37,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen Gana y Menos de 1.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.48,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S5 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 71.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Menos de 1.5 goles",
+          "match": "Bundesliga",
+          "odd": 4.35,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Más de 2.75 goles",
+          "match": "J-League",
+          "odd": 1.63,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Más de 3.75 goles",
+          "match": "Eliteserien",
+          "odd": 1.73,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala No pierde y Menos de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.74,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MON vs) Guadalajara",
+          "prop": "Guadalajara Gana y Más de 5.5 goles",
+          "match": "Liga MX",
+          "odd": 1.42,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Toulouse No pierde y Más de 4.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.33,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +1.75",
+          "match": "Serie A",
+          "odd": 1.32,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal No pierde y Menos de 4.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.35,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S6 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 67.8,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Bologna vs Roma",
+          "prop": "Menos de 1.5 goles",
+          "match": "Serie A",
+          "odd": 4.3,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Arminia Bielefeld",
+          "prop": "Menos de 2 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 1.52,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham No pierde y Más de 1.5 goles",
+          "match": "Championship",
+          "odd": 1.79,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "HÁ Krylia Sovetov +0.25",
+          "match": "Premier League",
+          "odd": 1.71,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Anota próximo gol (2)",
+          "match": "Primeira Liga",
+          "odd": 1.36,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "HÁ Deportivo Alaves +0.25",
+          "match": "La Liga",
+          "odd": 1.31,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MON vs) Guadalajara",
+          "prop": "Guadalajara Gana y Más de 4.5 goles",
+          "match": "Liga MX",
+          "odd": 1.34,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Anota próximo gol (1)",
+          "match": "Ligue 1",
+          "odd": 1.42,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S7 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 64.5,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Menos de 0.5 goles de Deportivo Alaves",
+          "match": "La Liga",
+          "odd": 4.0,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Energie Cottbus vs VfL Osnabruck",
+          "prop": "Menos de 3 goles",
+          "match": "Bundesliga",
+          "odd": 1.71,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Ninguno Anota próximo gol (4)",
+          "match": "Ligue 1",
+          "odd": 1.79,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Menos de 2.75 goles",
+          "match": "Liga MX",
+          "odd": 1.54,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Ninguno Anota próximo gol (5)",
+          "match": "Primeira Liga",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen +0.25",
+          "match": "Eredivisie",
+          "odd": 1.5,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Menos de 3.25 goles",
+          "match": "Championship",
+          "odd": 1.32,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov Gana y Más de 4.5 goles",
+          "match": "Premier League",
+          "odd": 1.33,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S8 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 62.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(GUA vs) Monterrey",
+          "prop": "Menos de 0.5 goles de Monterrey",
+          "match": "Liga MX",
+          "odd": 3.1,
+          "date": "Dec 04 · 03:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "Más de 2 goles de Red Bull Salzburg",
+          "match": "Bundesliga",
+          "odd": 2.06,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Tokyo vs Kawasaki Frontale",
+          "prop": "Total Par",
+          "match": "J-League",
+          "odd": 1.84,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Menos de 4.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.76,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking Gana y Menos de 2.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.61,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Menos de 5.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.37,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Bologna No pierde y Menos de 1.5 goles",
+          "match": "Serie A",
+          "odd": 1.38,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S9 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 62.1,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "HÁ VfL Osnabruck -1.5",
+          "match": "Bundesliga",
+          "odd": 4.9,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "HÁ Viking -0.25",
+          "match": "Eliteserien",
+          "odd": 1.72,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Más de 2.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.66,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar No pierde y Más de 4.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.68,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Más de 1.75 goles",
+          "match": "Championship",
+          "odd": 1.31,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KAW vs) Tokyo",
+          "prop": "Tokyo No pierde y Más de 1.5 goles",
+          "match": "J-League",
+          "odd": 1.39,
+          "date": "Dec 04 · 09:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Más de 3.5 goles",
+          "match": "Serie A",
+          "odd": 1.45,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SUN-S10 · 03/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Mañ · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 60.9,
+      "publishedAt": "2026-12-03T11:42:29Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-03",
+      "legs": [
+        {
+          "player": "Sheffield United vs West Ham",
+          "prop": "Menos de 1.5 goles",
+          "match": "Championship",
+          "odd": 3.34,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Energie Cottbus No pierde y Menos de 1.5 goles",
+          "match": "Bundesliga",
+          "odd": 1.87,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov No pierde y Más de 3.5 goles",
+          "match": "Premier League",
+          "odd": 1.81,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Más de 1.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.63,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Más de 2.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.7,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Menos de 4.25 goles",
+          "match": "Primeira Liga",
+          "odd": 1.35,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves Gana y Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 1.44,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W1 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 278.3,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Sheffield United vs West Ham",
+          "prop": "Menos de 1 goles",
+          "match": "Championship",
+          "odd": 8.7,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "Menos de 3 goles de Bayern Múnich",
+          "match": "Bundesliga",
+          "odd": 2.25,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +1.5",
+          "match": "Ligue 1",
+          "odd": 1.84,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Menos de 1.5 goles de Telstar",
+          "match": "Eredivisie",
+          "odd": 1.69,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Menos de 2.5 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 1.75,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Menos de 1.5 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.5,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Menos de 1.5 goles de Espanyol",
+          "match": "La Liga",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Menos de 1.5 goles de Bologna",
+          "match": "Serie A",
+          "odd": 1.34,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W2 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 224.0,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Menos de 1 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 8.5,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BAY vs) Paderborn 07",
+          "prop": "HÁ Paderborn 07 +2.5",
+          "match": "Bundesliga",
+          "odd": 1.94,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Menos de 1.5 goles de Groningen",
+          "match": "Eredivisie",
+          "odd": 1.98,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +1",
+          "match": "Eliteserien",
+          "odd": 1.63,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "HÁ PSG -1",
+          "match": "Ligue 1",
+          "odd": 1.59,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +1.5",
+          "match": "Serie A",
+          "odd": 1.39,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Más de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.37,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Más de 1.5 goles",
+          "match": "Premier League",
+          "odd": 1.39,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W3 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 184.2,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Menos de 2 goles",
+          "match": "Ligue 1",
+          "odd": 5.31,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Menos de 1.5 goles de Roma",
+          "match": "Serie A",
+          "odd": 1.96,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "HÁ Bayern Múnich -2.5",
+          "match": "Bundesliga",
+          "odd": 2.0,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 2.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.77,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Más de 1.5 goles de Groningen",
+          "match": "Eredivisie",
+          "odd": 1.75,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Menos de 2 goles de Molde",
+          "match": "Eliteserien",
+          "odd": 1.47,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Más de 0.5 goles de Dynamo Makhachkala",
+          "match": "Premier League",
+          "odd": 1.34,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "Más de 1 goles de West Ham",
+          "match": "Championship",
+          "odd": 1.45,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W4 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 154.9,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "Menos de 2.5 goles de Bayern Múnich",
+          "match": "Bundesliga",
+          "odd": 2.75,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Dynamo Makhachkala vs Krylia Sovetov",
+          "prop": "Menos de 1.5 goles",
+          "match": "Premier League",
+          "odd": 2.93,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Total Par",
+          "match": "Eliteserien",
+          "odd": 1.84,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Sheffield United No pierde y Más de 1.5 goles",
+          "match": "Championship",
+          "odd": 2.1,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Más de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.66,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Menos de 4.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.52,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Menos de 3.25 goles",
+          "match": "Serie A",
+          "odd": 1.45,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar No pierde y Menos de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.36,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W5 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 142.9,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Sporting Clube de Portugal vs Marítimo",
+          "prop": "Menos de 1 goles",
+          "match": "Primeira Liga",
+          "odd": 9.85,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Bayern Múnich vs Paderborn 07",
+          "prop": "Menos de 5 goles",
+          "match": "Bundesliga",
+          "odd": 1.51,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "HÁ Roma -0.25",
+          "match": "Serie A",
+          "odd": 1.56,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves Anota próximo gol (1)",
+          "match": "La Liga",
+          "odd": 1.69,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +1.5",
+          "match": "Eliteserien",
+          "odd": 1.43,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Más de 2.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.4,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Menos de 3.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.31,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov Gana y Más de 4.5 goles",
+          "match": "Premier League",
+          "odd": 1.39,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W6 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 138.3,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Más de 1.5 goles de Krylia Sovetov",
+          "match": "Premier League",
+          "odd": 2.47,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RED vs) Rheindorf Altach",
+          "prop": "Más de 1.5 goles de Rheindorf Altach",
+          "match": "Bundesliga",
+          "odd": 2.45,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Menos de 2.5 goles",
+          "match": "Eliteserien",
+          "odd": 2.2,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal No pierde y Menos de 2.5 goles",
+          "match": "Primeira Liga",
+          "odd": 2.28,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma No pierde y Más de 1.5 goles",
+          "match": "Serie A",
+          "odd": 1.53,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Más de 4.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.71,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves No pierde y Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.34,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Más de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.3,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W7 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 133.6,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +1.5",
+          "match": "Primeira Liga",
+          "odd": 2.39,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "HÁ Red Bull Salzburg -1.5",
+          "match": "Bundesliga",
+          "odd": 2.67,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Total Par",
+          "match": "Serie A",
+          "odd": 1.81,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Espanyol No pierde y Menos de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.96,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Más de 3.75 goles",
+          "match": "Eliteserien",
+          "odd": 1.52,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen Anota próximo gol (1)",
+          "match": "Eredivisie",
+          "odd": 1.76,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham No pierde y Más de 2.5 goles",
+          "match": "Championship",
+          "odd": 1.48,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "HÁ PSG -0.75",
+          "match": "Ligue 1",
+          "odd": 1.49,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W8 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 133.4,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "HÁ Roma -1.5",
+          "match": "Serie A",
+          "odd": 3.41,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PAD vs) Bayern Múnich",
+          "prop": "Más de 3.5 goles de Bayern Múnich",
+          "match": "Bundesliga",
+          "odd": 2.0,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "HÁ Sheffield United 0",
+          "match": "Championship",
+          "odd": 2.09,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "HÁ Krylia Sovetov 0",
+          "match": "Premier League",
+          "odd": 1.82,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Más de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.7,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Menos de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.56,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Más de 1.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.31,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "HÁ Viking 0",
+          "match": "Eliteserien",
+          "odd": 1.48,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W9 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 119.7,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Menos de 1 goles de Viking",
+          "match": "Eliteserien",
+          "odd": 5.5,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "Menos de 1.5 goles de VfL Osnabruck",
+          "match": "Bundesliga",
+          "odd": 1.72,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Menos de 1.5 goles",
+          "match": "Serie A",
+          "odd": 1.63,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Menos de 3.75 goles",
+          "match": "Ligue 1",
+          "odd": 1.71,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves Gana y Menos de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.48,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen Gana y Menos de 1.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.47,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham Gana y Más de 4.5 goles",
+          "match": "Championship",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Menos de 3.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.48,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W10 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 114.1,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Menos de 1.5 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 3.3,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Más de 1.5 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 2.01,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Más de 1 goles de Bologna",
+          "match": "Serie A",
+          "odd": 2.07,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Más de 5.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.84,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Más de 2.25 goles",
+          "match": "Championship",
+          "odd": 1.64,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Ninguno Anota próximo gol (4)",
+          "match": "Eredivisie",
+          "odd": 1.63,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "HÁ Krylia Sovetov +0.75",
+          "match": "Premier League",
+          "odd": 1.3,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Menos de 3.25 goles",
+          "match": "La Liga",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W11 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 105.5,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(ARM vs) Dynamo Dresden",
+          "prop": "Menos de 0.5 goles de Dynamo Dresden",
+          "match": "Bundesliga",
+          "odd": 2.89,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Espanyol Total Impar",
+          "match": "La Liga",
+          "odd": 2.16,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sheffield United vs West Ham",
+          "prop": "Total Impar",
+          "match": "Championship",
+          "odd": 1.85,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Bologna No pierde y Más de 4.5 goles",
+          "match": "Serie A",
+          "odd": 1.61,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Ninguno Anota próximo gol (4)",
+          "match": "Primeira Liga",
+          "odd": 1.64,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Más de 2.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.77,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Menos de 3.75 goles",
+          "match": "Eredivisie",
+          "odd": 1.47,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Gana y Más de 4.5 goles",
+          "match": "Premier League",
+          "odd": 1.33,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-W12 · 04/12",
+      "tier": "whale",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 101.3,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(BAY vs) Paderborn 07",
+          "prop": "HÁ Paderborn 07 +1.5",
+          "match": "Bundesliga",
+          "odd": 2.86,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking Gana y Más de 1.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.85,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "Groningen No pierde y Más de 4.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.99,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Espanyol No pierde y Más de 4.5 goles",
+          "match": "La Liga",
+          "odd": 1.75,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +1.75",
+          "match": "Ligue 1",
+          "odd": 1.62,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov No pierde y Más de 2.5 goles",
+          "match": "Premier League",
+          "odd": 1.57,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Menos de 3.75 goles",
+          "match": "Primeira Liga",
+          "odd": 1.47,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "HÁ West Ham +0.25",
+          "match": "Championship",
+          "odd": 1.47,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S1 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 99.9,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Menos de 1 goles",
+          "match": "La Liga",
+          "odd": 7.27,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Arminia Bielefeld",
+          "prop": "Menos de 2 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 1.52,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen 0",
+          "match": "Eredivisie",
+          "odd": 1.65,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "Molde vs Viking",
+          "prop": "Más de 4 goles",
+          "match": "Eliteserien",
+          "odd": 1.65,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +2.5",
+          "match": "Ligue 1",
+          "odd": 1.32,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 2 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 1.38,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham No pierde y Menos de 2.5 goles",
+          "match": "Championship",
+          "odd": 1.34,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Bologna vs Roma",
+          "prop": "Primero en (3) goles - Ninguno",
+          "match": "Serie A",
+          "odd": 1.36,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S2 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 97.9,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Menos de 1.5 goles",
+          "match": "Eredivisie",
+          "odd": 4.97,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BAY vs) Paderborn 07",
+          "prop": "HÁ Paderborn 07 +2",
+          "match": "Bundesliga",
+          "odd": 2.39,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Ninguno Anota próximo gol (5)",
+          "match": "Eliteserien",
+          "odd": 1.8,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves Gana y Más de 5.5 goles",
+          "match": "La Liga",
+          "odd": 1.73,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma No pierde y Menos de 4.5 goles",
+          "match": "Serie A",
+          "odd": 1.38,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov Gana y Más de 5.5 goles",
+          "match": "Premier League",
+          "odd": 1.37,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "Marítimo Total Par",
+          "match": "Primeira Liga",
+          "odd": 1.4,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S3 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 89.7,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Menos de 0.5 goles de Bologna",
+          "match": "Serie A",
+          "odd": 2.5,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ENE vs) VfL Osnabruck",
+          "prop": "Más de 1.5 goles de VfL Osnabruck",
+          "match": "Bundesliga",
+          "odd": 2.02,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sporting Clube de Portugal vs Marítimo",
+          "prop": "1st Half < 2nd Half",
+          "match": "Primeira Liga",
+          "odd": 1.95,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +0.75",
+          "match": "Eliteserien",
+          "odd": 1.8,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov No pierde y Menos de 4.5 goles",
+          "match": "Premier League",
+          "odd": 1.55,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Menos de 3.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.63,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DEP vs) Espanyol",
+          "prop": "Espanyol No pierde y Menos de 1.5 goles",
+          "match": "La Liga",
+          "odd": 1.4,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar No pierde y Más de 3.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.43,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S4 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 88.7,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Menos de 1 goles de Roma",
+          "match": "Serie A",
+          "odd": 3.6,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Arminia Bielefeld",
+          "prop": "Menos de 1.5 goles de Arminia Bielefeld",
+          "match": "Bundesliga",
+          "odd": 2.03,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Gana Viking",
+          "match": "Eliteserien",
+          "odd": 1.83,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +2.5",
+          "match": "Primeira Liga",
+          "odd": 1.57,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Más de 2.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.53,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Toulouse vs PSG",
+          "prop": "Menos de 4.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.35,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Menos de 1.5 goles de Krylia Sovetov",
+          "match": "Premier League",
+          "odd": 1.45,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Sheffield United vs West Ham",
+          "prop": "Más de 2 goles",
+          "match": "Championship",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S5 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 77.5,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Más de 3.5 goles de Sporting Clube de Portugal",
+          "match": "Primeira Liga",
+          "odd": 3.15,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "Más de 2 goles de Red Bull Salzburg",
+          "match": "Bundesliga",
+          "odd": 1.96,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala No pierde y Más de 4.5 goles",
+          "match": "Premier League",
+          "odd": 2.16,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar Total Par",
+          "match": "Eredivisie",
+          "odd": 1.77,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Deportivo Alaves No pierde y Más de 2.5 goles",
+          "match": "La Liga",
+          "odd": 1.68,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Más de 1.75 goles",
+          "match": "Serie A",
+          "odd": 1.33,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "Más de 2.75 goles",
+          "match": "Ligue 1",
+          "odd": 1.47,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S6 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 75.7,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Deportivo Alaves vs Espanyol",
+          "prop": "Más de 3.5 goles",
+          "match": "La Liga",
+          "odd": 3.88,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Total Impar",
+          "match": "Eredivisie",
+          "odd": 1.87,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "HÁ Bologna +0.75",
+          "match": "Serie A",
+          "odd": 1.9,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Menos de 1.5 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 1.73,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Más de 1.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.52,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(KRY vs) Dynamo Makhachkala",
+          "prop": "Dynamo Makhachkala Gana y Más de 5.5 goles",
+          "match": "Premier League",
+          "odd": 1.46,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Molde No pierde y Más de 5.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.43,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S7 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 72.8,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(VFL vs) Energie Cottbus",
+          "prop": "Menos de 1 goles de Energie Cottbus",
+          "match": "Bundesliga",
+          "odd": 2.88,
+          "date": "Dec 04 · 17:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "West Ham Anota próximo gol (1)",
+          "match": "Championship",
+          "odd": 1.84,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov Total Impar",
+          "match": "Premier League",
+          "odd": 1.99,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Bologna Total Par",
+          "match": "Serie A",
+          "odd": 1.65,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "Telstar vs Groningen",
+          "prop": "Primero en (3) goles - Ninguno",
+          "match": "Eredivisie",
+          "odd": 1.51,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG Gana y Menos de 5.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.64,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "Más de 1 goles de Molde",
+          "match": "Eliteserien",
+          "odd": 1.3,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "Sporting Clube de Portugal Gana y Más de 1.5 goles",
+          "match": "Primeira Liga",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S8 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 71.1,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "Molde vs Viking",
+          "prop": "Menos de 3 goles",
+          "match": "Eliteserien",
+          "odd": 4.08,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "Menos de 2 goles de Red Bull Salzburg",
+          "match": "Bundesliga",
+          "odd": 1.76,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "Más de 2 goles de PSG",
+          "match": "Ligue 1",
+          "odd": 1.53,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(SHE vs) West Ham",
+          "prop": "HÁ West Ham 0",
+          "match": "Championship",
+          "odd": 1.68,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(POR vs) Marítimo",
+          "prop": "HÁ Marítimo +3",
+          "match": "Primeira Liga",
+          "odd": 1.3,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Más de 1 goles de Deportivo Alaves",
+          "match": "La Liga",
+          "odd": 1.41,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen +0.25",
+          "match": "Eredivisie",
+          "odd": 1.49,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Menos de 2.5 goles",
+          "match": "Serie A",
+          "odd": 1.41,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S9 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 4,
+      "totalOdds": 70.1,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(RHE vs) Red Bull Salzburg",
+          "prop": "Menos de 1.5 goles de Red Bull Salzburg",
+          "match": "Bundesliga",
+          "odd": 2.38,
+          "date": "Dec 04 · 18:30",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(ESP vs) Deportivo Alaves",
+          "prop": "Más de 2.25 goles",
+          "match": "La Liga",
+          "odd": 1.9,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(ROM vs) Bologna",
+          "prop": "Menos de 2.75 goles",
+          "match": "Serie A",
+          "odd": 1.81,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MOL vs) Viking",
+          "prop": "Viking No pierde y Más de 2.5 goles",
+          "match": "Eliteserien",
+          "odd": 1.58,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Sheffield United No pierde y Más de 3.5 goles",
+          "match": "Championship",
+          "odd": 1.65,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "Krylia Sovetov Total Par",
+          "match": "Premier League",
+          "odd": 1.73,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(PSG vs) Toulouse",
+          "prop": "HÁ Toulouse +2",
+          "match": "Ligue 1",
+          "odd": 1.46,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "void"
+        },
+        {
+          "player": "(GRO vs) Telstar",
+          "prop": "Telstar Gana y Más de 5.5 goles",
+          "match": "Eredivisie",
+          "odd": 1.3,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
+    },
+    {
+      "id": "SAT-S10 · 04/12",
+      "tier": "shark",
+      "sport": "futbol",
+      "title": "Hoy · Fútbol Props Mix",
+      "confidence": 3,
+      "totalOdds": 69.4,
+      "publishedAt": "2026-12-04T11:40:49Z",
+      "status": "lost",
+      "resolvedAt": "2026-12-05",
+      "dia": "2026-12-04",
+      "legs": [
+        {
+          "player": "(BAY vs) Paderborn 07",
+          "prop": "Menos de 0.5 goles de Paderborn 07",
+          "match": "Bundesliga",
+          "odd": 2.38,
+          "date": "Dec 04 · 19:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(MAR vs) Sporting Clube de Portugal",
+          "prop": "HÁ Sporting Clube de Portugal -2.25",
+          "match": "Primeira Liga",
+          "odd": 2.13,
+          "date": "Dec 04 · 20:15",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(TEL vs) Groningen",
+          "prop": "HÁ Groningen -0.25",
+          "match": "Eredivisie",
+          "odd": 1.91,
+          "date": "Dec 04 · 19:00",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(BOL vs) Roma",
+          "prop": "Roma Gana y Más de 4.5 goles",
+          "match": "Serie A",
+          "odd": 1.67,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(DYN vs) Krylia Sovetov",
+          "prop": "HÁ Krylia Sovetov +0.25",
+          "match": "Premier League",
+          "odd": 1.59,
+          "date": "Dec 04 · 16:30",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(TOU vs) PSG",
+          "prop": "PSG No pierde y Más de 2.5 goles",
+          "match": "Ligue 1",
+          "odd": 1.56,
+          "date": "Dec 04 · 19:45",
+          "sport": "futbol",
+          "result": "lost"
+        },
+        {
+          "player": "(WHU vs) Sheffield United",
+          "prop": "Menos de 3.25 goles",
+          "match": "Championship",
+          "odd": 1.32,
+          "date": "Dec 04 · 20:00",
+          "sport": "futbol",
+          "result": "won"
+        },
+        {
+          "player": "(VIK vs) Molde",
+          "prop": "HÁ Molde +1.75",
+          "match": "Eliteserien",
+          "odd": 1.31,
+          "date": "Dec 04 · 18:00",
+          "sport": "futbol",
+          "result": "lost"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-04T22:03:53.445161+00:00"
+  "updated_at": "2026-12-05T00:11:02.186273+00:00"
 }
