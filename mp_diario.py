@@ -515,9 +515,19 @@ def archivar(reg, hist):
             r = lr.get(f"{tk['id']}_{j}")
             leg['result'] = 'void' if r == 'push' else r
             legs.append(leg)
+        # Un billete ganado con selecciones anuladas (devolucion) paga solo por las que acerto:
+        # se muestra esa cuota y se guarda aparte la que se habia publicado (5-dic-2026).
+        total, extra = tk['totalOdds'], {}
+        if estado == 'won' and any(l['result'] == 'void' for l in legs):
+            real = 1.0
+            for l in legs:
+                if l['result'] == 'won':
+                    real *= float(l['odd'])
+            total, extra = round(real, 2), {'totalOddsPublicada': tk['totalOdds']}
         hist['tickets'].append({
+            **extra,
             'id': uid, 'tier': tk['tier'], 'sport': tk['sport'], 'title': tk['title'],
-            'confidence': tk['confidence'], 'totalOdds': tk['totalOdds'],
+            'confidence': tk['confidence'], 'totalOdds': total,
             'publishedAt': tk['publishedAt'] or reg['generado'],
             'status': estado, 'resolvedAt': datetime.now(timezone.utc).strftime('%Y-%m-%d'),
             'dia': reg['dia'], 'legs': legs,

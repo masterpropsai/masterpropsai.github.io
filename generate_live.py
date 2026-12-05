@@ -1739,7 +1739,9 @@ def build_tickets(pool):
     for ticket in tickets:
         tier = ticket['tier']
         counters[tier] += 1
-        ticket['id'] = f"{tier[0].upper()}{counters[tier]}"
+        # 'segura' y 'shark' empezaban los dos con S: dos billetes con el mismo id comparten
+        # los resultados de sus selecciones (paso el 1-dic-2026). Segura = G.
+        ticket['id'] = f"{'G' if tier == 'segura' else tier[0].upper()}{counters[tier]}"
         sports_in = list(set(l['sport'] for l in ticket['legs']))
         if len(sports_in) == 1:
             ticket['title'] = f"{SPORT_NAMES.get(sports_in[0], 'Multi')} Props Mix"
