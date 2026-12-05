@@ -46,6 +46,9 @@ jobs:
           DBBET_CLIENT_ID: ${{ secrets.DBBET_CLIENT_ID }}
           DBBET_CLIENT_SECRET: ${{ secrets.DBBET_CLIENT_SECRET }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          # (4-dic-2026, Mauro) Los billetes se arman con los picks de gambeta.ai (publicados +
+          # confianza Media), cada seleccion entre 1,40 y 3,30. Vaciar para volver al armado viejo.
+          MP_GAMBETA: '1'
         run: |
           HORA=$(TZ=America/Argentina/Buenos_Aires date +%H)
           if python mp_diario.py hoy; then
@@ -55,10 +58,20 @@ jobs:
             # apenas cambio la fecha: salian 6 horas antes, con cuotas mas viejas.
             echo "Son las $HORA h en Argentina: los billetes del dia salen desde las 06:00."
           else
-            python mp_build.py
-            python mp_publish_coupons.py
-            python mp_diario.py guardar
-            python mp_diario.py resolver
+            # Si el armado se rompe, la corrida falla aca: nunca se guarda la pagina de ayer como si fuera la de hoy.
+            python mp_build.py > build.log 2>&1 || { tail -40 build.log; exit 1; }
+            grep -E 'GAMBETA|ESPN|mp_build' build.log || true
+            N=$(python -c "import history_lib as h;print(len(h.parse_tickets(open('index.html',encoding='utf-8').read())))")
+            if [ "$N" -lt 1 ]; then
+              # Sin picks de Gambeta que crucen todavia: no se publica una pagina vacia ni se
+              # frena la publicacion de resultados. La proxima corrida vuelve a intentar.
+              echo "::warning::El armado no dio billetes ($N). Se deja la pagina como estaba y se reintenta en la proxima corrida."
+              git checkout -- index.html template.html coupons.json tickets_data.json
+            else
+              python mp_publish_coupons.py
+              python mp_diario.py guardar
+              python mp_diario.py resolver
+            fi
           fi
 
       - name: Versiones por idioma, sitemap y gates

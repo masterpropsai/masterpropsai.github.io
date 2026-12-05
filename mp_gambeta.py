@@ -170,7 +170,7 @@ def _cuota(evento, tipo, param=None):
     return None, None
 
 
-def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None):
+def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None, escudos_de=None):
     """Cada pick de Gambeta -> seleccion lista para el billete (con la cuota de DBbet)."""
     por_juego = {}
     for p in pool:
@@ -276,8 +276,14 @@ def cruzar(picks, pool, eventos, g, parecido, resoluble=None, crudos=None):
         s = dict(molde)
         for k in ('logoA', 'logoB'):
             s.pop(k, None)
+        # El molde es una seleccion cualquiera del partido: su escudo puede ser el del rival.
+        ea, eb = escudos_de(molde.get('link')) if escudos_de else ('', '')
         if jugador == gen:
             s['logo'] = ''
+            if ea and eb:
+                s['logoA'], s['logoB'] = ea, eb
+        else:
+            s['logo'] = ea if lado == 'home' else eb
         s.update({
             'player': jugador, 'prop': texto, 'odd': cuota, 'team': '' if jugador == gen else g.abbrev(nom(lado)),
             'is_winner': es_ganador, 'side': lado if lado in ('home', 'away') else 'home',
@@ -360,7 +366,7 @@ def armar(sel, rnd=None):
     return tickets
 
 
-def instalar(g, eventos, parecido, resoluble=None, crudos=None):
+def instalar(g, eventos, parecido, resoluble=None, crudos=None, escudos_de=None):
     """Reemplaza generate_live.build_tickets. `eventos` = {sportEventId: evento del feed}."""
     import time
     cache = {}
@@ -368,6 +374,6 @@ def instalar(g, eventos, parecido, resoluble=None, crudos=None):
     def build_tickets(pool):
         if 'picks' not in cache:
             cache['picks'] = traer(time.time())
-        return armar(cruzar(cache['picks'], pool, eventos, g, parecido, resoluble, crudos))
+        return armar(cruzar(cache['picks'], pool, eventos, g, parecido, resoluble, crudos, escudos_de))
 
     g.build_tickets = build_tickets

@@ -145,8 +145,18 @@ if mp_estricto.encendido():
     print('MODO ESTRICTO encendido')
 
 # Modo Gambeta (MP_GAMBETA=1): billetes largos armados con los picks de gambeta.ai.
+def _escudos_de(link):
+    """(escudo del local, escudo del visitante) de un partido del feed: gambeta.ai o, si no, el de la casa."""
+    ev = _por_link.get(link or '')
+    if not ev:
+        return '', ''
+    t1, t2, liga, i1, i2 = ev
+    return (escudos.escudo(t1, liga) or (g.LOGO_BASE + i1 if i1 else ''),
+            escudos.escudo(t2, liga) or (g.LOGO_BASE + i2 if i2 else ''))
+
+
 if mp_gambeta.encendido():
-    mp_gambeta.instalar(g, _eventos, mp_diario.parecido, mp_diario.resoluble, _crudos)
+    mp_gambeta.instalar(g, _eventos, mp_diario.parecido, mp_diario.resoluble, _crudos, _escudos_de)
     # La tanda larga (megalodones y whales) abarca toda la ventana, no solo hoy y manana.
     _bpp = g.build_prop_pool
 
