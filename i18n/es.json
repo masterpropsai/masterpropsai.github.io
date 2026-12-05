@@ -733,5 +733,21 @@
   "tipo": "meta",
   "es": "🏆 Billetes largos x10+ armados por IA. Sharp odds de Pinnacle, edge matemático verificado y track record público. Gratis, sin registro. Apostá en 1 click en DBbet con 100% bonus.",
   "nota": "max 160 caracteres"
+ },
+ "prop.dc_team": {
+  "tipo": "prop",
+  "es": "Gana {team} o Empate"
+ },
+ "prop.draw": {
+  "tipo": "prop",
+  "es": "Empate"
+ },
+ "prop.either": {
+  "tipo": "prop",
+  "es": "Gana cualquiera de los dos"
+ },
+ "prop.btts_yes": {
+  "tipo": "prop",
+  "es": "Ambos anotan - Sí"
  }
 }

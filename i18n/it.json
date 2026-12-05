@@ -181,5 +181,9 @@
  "prop.handicap": "Handicap {team} {n}",
  "prop.race_none": "Primo a segnare ({n}) gol - Nessuno",
  "meta.title": "💰 MasterProps — Schedine Lunghe x10+ con IA e Sharp Odds Pinnacle",
- "meta.description": "🏆 Schedine lunghe x10+ create dall'IA. Sharp odds Pinnacle, edge verificato e storico pubblico. Gratis, senza registrarti. Gioca in 1 clic su DBbet, bonus 100%."
+ "meta.description": "🏆 Schedine lunghe x10+ create dall'IA. Sharp odds Pinnacle, edge verificato e storico pubblico. Gratis, senza registrarti. Gioca in 1 clic su DBbet, bonus 100%.",
+ "prop.dc_team": "Doppia chance {team}",
+ "prop.draw": "Pareggio",
+ "prop.either": "Vince una delle due (no pareggio)",
+ "prop.btts_yes": "Entrambe segnano - Sì"
 }

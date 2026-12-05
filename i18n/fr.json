@@ -181,5 +181,9 @@
  "prop.handicap": "Handicap {team} {n}",
  "prop.race_none": "Premier à ({n}) buts - Aucun",
  "meta.title": "💰 MasterProps — Tickets longs x10+ par IA, Sharp Odds Pinnacle",
- "meta.description": "🏆 Tickets longs x10+ créés par IA. Sharp odds Pinnacle, edge vérifié, historique public. Gratuit, sans inscription. Parie en 1 clic sur DBbet, bonus 100%."
+ "meta.description": "🏆 Tickets longs x10+ créés par IA. Sharp odds Pinnacle, edge vérifié, historique public. Gratuit, sans inscription. Parie en 1 clic sur DBbet, bonus 100%.",
+ "prop.dc_team": "{team} ou nul",
+ "prop.draw": "Match nul",
+ "prop.either": "L'une des deux équipes gagne (pas de nul)",
+ "prop.btts_yes": "Les deux équipes marquent - Oui"
 }

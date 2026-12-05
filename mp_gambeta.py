@@ -352,7 +352,7 @@ def armar(sel, rnd=None):
     for t in tickets:
         cont[t['tier']] = cont.get(t['tier'], 0) + 1
         t['id'] = '%s%d' % (t['tier'][0].upper(), cont[t['tier']])
-        t['title'] = 'Fútbol · picks de Gambeta'
+        t['title'] = 'Fútbol Props Mix'
         del t['clave']
         print('   GAMBETA billete %-4s %-9s x%-9.1f %2d selecciones (%d publicadas)'
               % (t['id'], t['tier'], t['total_odds'], len(t['legs']), round(t.pop('pub') * len(t['legs']))))

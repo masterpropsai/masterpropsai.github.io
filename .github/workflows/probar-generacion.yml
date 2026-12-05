@@ -38,3 +38,13 @@ jobs:
           python mp_build.py | grep -E 'DUMP|GAMBETA|ESTRICTO|ESPN|resolubles|combinadas|Total:|mp_build|Odds API|ligas activas|precio justo|datos sharp|descartados|Market'
           python mp_publish_coupons.py | tail -1
           python -c "import history_lib as h;t=h.parse_tickets(open('index.html',encoding='utf-8').read());import os;print(len(t),'billetes');assert len(t)>=5 or os.environ.get('MP_ESTRICTO') or os.environ.get('MP_GAMBETA')"
+      - name: Guardar la pagina generada (para mirarla sin publicar)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pagina-en-seco
+          path: |
+            index.html
+            tickets_data.json
+          retention-days: 3
+

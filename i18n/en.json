@@ -181,5 +181,9 @@
  "prop.handicap": "Handicap {team} {n}",
  "prop.race_none": "Race to ({n}) goals - Neither",
  "meta.title": "💰 MasterProps — x10+ AI Long-Shot Tickets, Pinnacle Sharp Odds",
- "meta.description": "🏆 AI-built x10+ long-shot tickets. Pinnacle sharp odds, verified mathematical edge, public track record. Free, no sign-up. Bet in 1 click at DBbet, 100% bonus."
+ "meta.description": "🏆 AI-built x10+ long-shot tickets. Pinnacle sharp odds, verified mathematical edge, public track record. Free, no sign-up. Bet in 1 click at DBbet, 100% bonus.",
+ "prop.dc_team": "{team} win or draw",
+ "prop.draw": "Draw",
+ "prop.either": "Either team to win (no draw)",
+ "prop.btts_yes": "Both teams to score - Yes"
 }
